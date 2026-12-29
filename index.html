@@ -1,45 +1,63 @@
 <!doctype html><html lang="bg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WebVision Radar</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f8fc;color:#102a3a;font:15px/1.5 system-ui}main{max-width:980px;margin:auto;padding:28px 5%}header,section,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;font-size:19px}b,summary{color:#006dc7}h1{font-size:clamp(34px,6vw,55px);letter-spacing:-.05em;line-height:1.04;margin:44px 0 15px}p,small{color:#516779}small{font-size:13px}article{background:white;border:1px solid #dfeaf2;border-radius:22px;padding:22px;margin:14px 0;box-shadow:0 6px 20px #163a5006}h2{font-size:21px;letter-spacing:-.025em;line-height:1.28;overflow-wrap:anywhere}button,input,select,a,textarea{font:inherit;color:inherit;padding:11px 15px;border-radius:13px;border:1px solid #d7e4f0;background:white;max-width:100%}button,select,a,summary{cursor:pointer}a{background:#102a3a;color:white;text-decoration:none}a:hover,button:hover{background:#0072dc;color:white}input{flex:1;min-width:170px}nav{margin:27px 0 15px}section b{margin-left:auto;background:#e6f8f2;color:#11694b;border-radius:12px;padding:5px 10px}details{margin-top:16px}textarea{width:100%;margin:12px 0}strong{font-size:17px}#status{font-size:14px}i{display:inline-block;background:repeating-radial-gradient(circle at center,#0072dc 0 3px,#c7eaff 4px 6px);border-radius:50%;width:26px;height:26px;vertical-align:middle;margin-right:8px}
+main{max-width:1100px}#tabs{display:flex;gap:8px;flex-wrap:wrap;margin:25px 0 12px}#tabs button{font-weight:600;font-size:14px;padding:10px 12px}button.on{color:white;background:#096ad8;border-color:#096ad8}#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,395px),1fr));gap:15px}article{margin:0;display:flex;flex-direction:column;min-width:0}article p{margin:0 0 20px;flex:1}h2{margin:16px 0 9px}a.light{background:white;color:#095db7}a.ref{background:none;border:none;color:#526579;text-decoration:underline;padding:0;font-size:13px}nav{margin:16px 0}section{justify-content:space-between}section button{padding:5px 10px;font-size:14px}footer{gap:7px}footer a{font-size:14px;padding:10px 12px}#audit{margin:36px 0 15px}#hint{padding:15px 18px;background:#e6f2ff;color:#154675;border-radius:16px}#total{display:block;margin:20px 0 13px}#status{margin-top:7px}h1{font-size:clamp(34px,5vw,47px)}@media(max-width:540px){main{padding-top:18px}h1{margin-top:28px}article{padding:17px}nav>*{width:100%}#tabs button{flex-grow:1}}
 </style>
 <main><header><strong><i></i>WebVision <b>Radar</b></strong><button id="refresh">Обнови</button></header>
-<h1>Кой търси сайт?</h1><p id="status">Зареждане…</p>
-<nav><input id="q" placeholder="Търси по ниша или дума"><select id="src"><option value="">Всички източници</option><option>Freelancer</option><option>PeoplePerHour</option></select><select id="sort"><option>По оценка</option><option>Най-нови</option><option>Запазени</option><option>80+ точки</option></select></nav>
-<strong id="total"></strong><p>Оценката показва съвпадение по ключови думи, давност и бюджет. Провери дали обявата още е отворена.</p><div id="list"></div></main>
+<h1>На кого да пиша?</h1><div id="status"></div>
+<div id="tabs"></div><div id="hint"></div>
+<nav><input id="q" placeholder="Търси име или ниша" aria-label="Търсене"><select id="where" aria-label="Град или източник"></select><select id="stage" aria-label="Статус"><option value="">Всички</option><option>Нови</option><option>Запазени</option><option>Писах</option><option>Отговориха</option><option>Пропуснати</option></select></nav>
+<strong id="total"></strong><div id="list"></div>
+<details id="audit"><summary>Източници и последна проверка</summary><div id="sources"></div><p>Профилите са от <a class="ref" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL</a>. <a class="ref" href="https://data.cityofchicago.org/d/r5kz-chrr">Лицензи на Чикаго</a>. Записите са извадка. Статусите се пазят само в този браузър. Няма автоматично изпращане.</p></details></main>
 <script>
-const el=id=>document.getElementById(id), date=n=>new Date(n*1000).toLocaleString('bg-BG',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})
-let data, saved=new Set(JSON.parse(localStorage.getItem('wv-radar')||'[]'))
-function render(){
-if(!data)return
-let items=data.items.filter(x=>(!el('src').value||el('src').value===x.name)&&(x.title+' '+x.tag).toLowerCase().includes(el('q').value.trim().toLowerCase())&&(el('sort').selectedIndex!==2||saved.has(x.url))&&(el('sort').selectedIndex!==3||x.score>=80))
-if(el('sort').selectedIndex===1)items.sort((a,b)=>b.date-a.date)
-el('total').textContent=items.length+' обяви'
-el('list').replaceChildren()
-for(let x of items){
+const $=id=>document.getElementById(id),date=t=>new Date(t*1000).toLocaleString('bg-BG',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}),groups={ig:'Instagram',request:'Търсят сайт',permit:'Нови лицензи',market:'Борси',all:'Всички'}
+let group='ig',rows=[],st={}
+try{for(let url of JSON.parse(localStorage.getItem('wv-radar')||'[]'))st[url]='Запазени';Object.assign(st,JSON.parse(localStorage.getItem('wv-direct')||'{}'))}catch{}
+const state=x=>st[x.url]||'Нови'
+function render(reset=false){
+let data=rows.filter(x=>x.kind===group||group==='all')
+if(reset){
+$('tabs').replaceChildren()
+for(let [k,label] of Object.entries(groups)){
+let b=document.createElement('button');b.textContent=label+' · '+rows.filter(x=>x.kind===k||k==='all').length;b.className=k===group?'on':'';b.onclick=()=>{group=k;$('q').value=$('stage').value='';render(true)};$('tabs').append(b)}
+$('where').replaceChildren(new Option('Всички места и източници',''))
+for(let city of new Set(data.map(x=>x.city)))$('where').add(new Option(city,city))
+$('hint').textContent={ig:'Първо провери линка в Instagram. Ако няма сайт, отвори „Какво да напиша?“, прегледай текста и го изпрати лично.',request:'Публични заявки за уеб работа. Провери изискванията и срока, преди да кандидатстваш.',permit:'Нов лиценз в Чикаго. Провери дали бизнесът е отворил и как можеш да се свържеш с него.',market:'Тук са старите обяви от платформи за фрийлансъри. Може да изискват профил и оценка.',all:'Избери статус „Писах“, за да избегнеш повторно съобщение.'}[group]}
+data=data.filter(x=>(!$('where').value||$('where').value===x.city)&&(!$('stage').value?state(x)!=='Пропуснати':state(x)===$('stage').value)&&[x.title,x.city,x.tag].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))
+$('total').textContent=data.length?'Резултати · '+data.length:'Няма съвпадения с тези филтри.'
+$('list').replaceChildren()
+for(let x of data){
 let a=document.createElement('article')
-a.innerHTML='<section><small></small><b></b></section><h2></h2><p></p><footer><a target="_blank" rel="noopener noreferrer">Към обявата ↗</a><button></button></footer><details><summary>Предложение за отговор</summary><textarea rows="5"></textarea><button>Копирай</button></details>'
-let f=s=>a.querySelector(s)
-f('small').textContent=x.name+' · '+date(x.date)
-f('b').textContent=x.score+'/100'
+a.innerHTML='<section><b></b><select aria-label="Състояние"></select></section><h2></h2><p></p><footer><a target="_blank" rel="noopener noreferrer"></a><a class="light" target="_blank" rel="noopener noreferrer">Провери за сайт ↗</a></footer><details><summary>Какво да напиша?</summary><p></p><textarea aria-label="Чернова на английски" rows="6"></textarea><button>Копирай текста</button></details><div style="margin-top:12px"><a class="ref" target="_blank" rel="noopener noreferrer">Източник ↗</a></div>'
+let f=s=>a.querySelector(s),ig=x.kind==='ig',permit=x.kind==='permit',business=ig||permit
+f('b').textContent=x.tag
+let sel=f('select');for(let o of Array.from($('stage').options).slice(1))sel.add(new Option(o.value,o.value));sel.value=state(x)
+sel.onchange=()=>{st[x.url]=sel.value;try{localStorage.setItem('wv-direct',JSON.stringify(st))}catch{}if($('stage').value||sel.value==='Пропуснати')render()}
 f('h2').textContent=x.title
-f('p').textContent=x.tag+(x.price?'   ·   '+x.price:'')
-f('a').href=x.url
-f('button').textContent=saved.has(x.url)?'★ Запазено':'☆ Запази'
-f('button').onclick=()=>{saved.has(x.url)?saved.delete(x.url):saved.add(x.url);localStorage.setItem('wv-radar',JSON.stringify([...saved]));render()}
-let idea=/book|rental|restaurant/i.test(x.title)?'make it easy to check availability and request a booking on mobile':x.tag==='Онлайн магазин'?'simplify the path from product discovery to checkout':x.tag==='Редизайн'?'identify what to preserve and sketch a clearer mobile layout':'bring your main offer and one clear next step to the first screen'
-f('textarea').value='Hi! I saw your project “'+x.title+'”. I’d start by looking at how to '+idea+'. What action matters most to you when someone visits the site? I can share a quick layout idea here if helpful.'
-f('details button').onclick=async e=>{try{await navigator.clipboard.writeText(f('textarea').value);e.target.textContent='Копирано'}catch{f('textarea').select();e.target.textContent='Копирай ръчно'}}
-el('list').append(a)
-}
-if(!items.length)el('list').textContent='Няма съвпадения. Промени филтрите.'
-}
+f('p').textContent=x.city+' · '+(ig?'В OpenStreetMap липсва сайт. Няма потвърдено запитване.':permit?'Лиценз от '+new Date(x.date*1000).toISOString().slice(0,10)+'. Не е потвърдено търсене на сайт.':date(x.date)+(x.price?' · '+x.price:''))
+f('a').textContent=ig?'Instagram ↗':permit?'Потърси в Maps ↗':'Виж обявата ↗'
+f('a').href=x.url;f('.ref').href=x.source||x.url
+if(business)f('.light').href='https://www.google.com/search?q='+encodeURIComponent(x.title+' '+x.city.split(',')[0]+' official website')
+else f('.light').remove()
+let food=/Кафене|Заведение|Пъб|Бар|Ресторант|хранене|Пекарна|Сладолед|Сладкарница/.test(x.tag),salon=/салон|Салон|студио|Масажи|Татуировки/.test(x.tag)
+let idea=food?'your menu, opening hours and directions':salon?'your services, prices and a booking link':'what you offer, photos and an easy way to get in touch'
+f('details p').textContent=business?'Предложи кратък примерен дизайн. Изпрати само след проверка на профила.':'Попитай за целта на сайта и се съобрази с условията в обявата.'
+f('textarea').value=business?'Hi '+x.title+' team! I’m Angel from WebVision. Would a simple mobile page with '+idea+' be useful for your customers? I’d be happy to sketch a homepage idea for you. Interested?':'Hi! I saw your listing “'+x.title+'”. What should visitors be able to do first when they arrive on the site? I’d be happy to suggest a layout based on your priorities.'
+f('button').onclick=async e=>{try{await navigator.clipboard.writeText(f('textarea').value);e.target.textContent='Копирано'}catch{f('textarea').select();e.target.textContent='Копирай ръчно'}}
+$('list').append(a)
+}}
 async function load(){
 try{
-data=location.protocol==='file:'?snapshot:await (await fetch('data.json',{cache:'no-store'})).json()
-el('status').textContent=(Date.now()/1000-data.time>7200?'Стари данни · ':'')+'Последна проверка '+date(data.time)+' · '+Object.entries(data.feeds).map(([k,v])=>k+' '+(v??'недостъпен')).join(' · ')
-render()
-}catch{el('status').textContent='Неуспешно зареждане. Опитай отново.'}}
-for(let id of ['src','sort','q'])el(id).oninput=render
-el('refresh').onclick=load
-load();setInterval(load,300000)
+let d=await (await fetch('data.json',{cache:'no-store'})).json()
+rows=[...Object.values(d.sources).flatMap(s=>s.items),...d.items.map(x=>({...x,kind:'market',city:x.name}))]
+$('status').textContent='Последно сканиране · '+date(d.time)+(Date.now()/1000-d.time>7200?' · остарели данни':'')
+$('sources').replaceChildren()
+for(let [k,s] of Object.entries(d.sources)){let p=document.createElement('p');p.textContent=k+' · '+(s.failed?'недостъпен · ':'')+(s.at?date(s.at)+' · '+s.items.length:'няма данни');$('sources').append(p)}
+for(let [k,n] of Object.entries(d.feeds)){let p=document.createElement('p');p.textContent=k+' · '+(n??'недостъпен');$('sources').append(p)}
+if(!rows.some(x=>x.kind===group))group='all'
+render(true)
+}catch{$('status').textContent='Грешка при зареждане. Натисни Обнови.'}}
+for(let id of ['q','where','stage'])$(id).oninput=()=>render()
+$('refresh').onclick=load
+load()
 </script></html>

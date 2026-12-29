@@ -1,5 +1,932 @@
 {
-  "time": 1798544963,
+  "time": 1798545365,
+  "sources": {
+    "Маями": {
+      "at": 1798545365,
+      "items": [
+        {
+          "title": "Mary's Cafeteria",
+          "city": "Маями, САЩ",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/maryscafemiami/",
+          "source": "https://www.openstreetmap.org/node/2623048423",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Materia Collection",
+          "city": "Маями, САЩ",
+          "tag": "Мебели",
+          "url": "https://www.instagram.com/materiacollection/",
+          "source": "https://www.openstreetmap.org/node/6027889880",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "BobaBurger",
+          "city": "Маями, САЩ",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/bobaburger_mia/",
+          "source": "https://www.openstreetmap.org/node/6027891727",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Southwest Smothie Bar",
+          "city": "Маями, САЩ",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/swsmoothiebar/",
+          "source": "https://www.openstreetmap.org/node/12249387901",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "South Florida Face and Body",
+          "city": "Маями, САЩ",
+          "tag": "Козметично студио",
+          "url": "https://www.instagram.com/soflofaceandbody/",
+          "source": "https://www.openstreetmap.org/node/12620780170",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Harbor Café",
+          "city": "Маями, САЩ",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/bayharbor.cafe/",
+          "source": "https://www.openstreetmap.org/node/12943723297",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "WOW Brows Miami",
+          "city": "Маями, САЩ",
+          "tag": "Козметично студио",
+          "url": "https://www.instagram.com/wowbrowsmiami/",
+          "source": "https://www.openstreetmap.org/node/12943771601",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Vizavi Beauty",
+          "city": "Маями, САЩ",
+          "tag": "Козметично студио",
+          "url": "https://www.instagram.com/vizavi.beauty/",
+          "source": "https://www.openstreetmap.org/node/13293529096",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Juice Fountain",
+          "city": "Маями, САЩ",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/juicefountain305/",
+          "source": "https://www.openstreetmap.org/node/13472554060",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Yaye Africa Group",
+          "city": "Маями, САЩ",
+          "tag": "Бутик",
+          "url": "https://www.instagram.com/yayeafrica/",
+          "source": "https://www.openstreetmap.org/node/13563235499",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Bite Sandwich",
+          "city": "Маями, САЩ",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/bite.sandwich/",
+          "source": "https://www.openstreetmap.org/node/13604478201",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Portobello Ristorante",
+          "city": "Маями, САЩ",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/portobellomiami/",
+          "source": "https://www.openstreetmap.org/node/13638460781",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Cesar Barbershop",
+          "city": "Маями, САЩ",
+          "tag": "Фризьорски салон",
+          "url": "https://www.instagram.com/cesar_barbershop00/",
+          "source": "https://www.openstreetmap.org/node/13690071791",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Juice Fountain 305",
+          "city": "Маями, САЩ",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/juicefountain305/",
+          "source": "https://www.openstreetmap.org/node/13915805270",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "El Shaddai Latin Grill",
+          "city": "Маями, САЩ",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/elshaddailatingrill/",
+          "source": "https://www.openstreetmap.org/node/14106540379",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "BAM BURGER (KENDALL)",
+          "city": "Маями, САЩ",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/bam_burger_miami/",
+          "source": "https://www.openstreetmap.org/node/14310876218",
+          "kind": "ig",
+          "date": 1798545365
+        }
+      ]
+    },
+    "Лондон": {
+      "at": 1798545365,
+      "items": [
+        {
+          "title": "Prince of Wales",
+          "city": "Лондон, Великобритания",
+          "tag": "Пъб",
+          "url": "https://www.instagram.com/prince.of.wales.se1/",
+          "source": "https://www.openstreetmap.org/node/264790279",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "The Macbeth",
+          "city": "Лондон, Великобритания",
+          "tag": "Пъб",
+          "url": "https://www.instagram.com/themacbethhoxton/",
+          "source": "https://www.openstreetmap.org/node/288170087",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "High Ground",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/highgroundn1/",
+          "source": "https://www.openstreetmap.org/node/348310319",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Old Tigers Head",
+          "city": "Лондон, Великобритания",
+          "tag": "Пъб",
+          "url": "https://www.instagram.com/theoldtigersheadblackheath/",
+          "source": "https://www.openstreetmap.org/node/449207412",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Sista Barista",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/sistabaristacafe/",
+          "source": "https://www.openstreetmap.org/node/581057258",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Lily's Nail Spa",
+          "city": "Лондон, Великобритания",
+          "tag": "Козметично студио",
+          "url": "https://www.instagram.com/lily.nails.spa.oldstreet/",
+          "source": "https://www.openstreetmap.org/node/2019120101",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Stone Bros Cafe",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/stonebroscafe/",
+          "source": "https://www.openstreetmap.org/node/2611269665",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "The Duke",
+          "city": "Лондон, Великобритания",
+          "tag": "Пъб",
+          "url": "https://www.instagram.com/the.duke.deptford/",
+          "source": "https://www.openstreetmap.org/node/3371176988",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Broccoli",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/broccolicafe/",
+          "source": "https://www.openstreetmap.org/node/3547373372",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Lime",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/limebarrestaurant/",
+          "source": "https://www.openstreetmap.org/node/3745103747",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Aladdin's Cave",
+          "city": "Лондон, Великобритания",
+          "tag": "Мебели",
+          "url": "https://www.instagram.com/aladdinscave_lewisham/",
+          "source": "https://www.openstreetmap.org/node/4006326551",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "The Milk Tree",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/themilktree.london/",
+          "source": "https://www.openstreetmap.org/node/4042751192",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Shugetsu",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/shugetsu_london/",
+          "source": "https://www.openstreetmap.org/node/4257914191",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Low Line Louie",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/low_line_louie/",
+          "source": "https://www.openstreetmap.org/node/4775013257",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Magic Falafel",
+          "city": "Лондон, Великобритания",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/magic_falafel/",
+          "source": "https://www.openstreetmap.org/node/5312201223",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Eastern Bloc",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/easternblocfood/",
+          "source": "https://www.openstreetmap.org/node/5333396121",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Tamping Grounds",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/tampinggrounds/",
+          "source": "https://www.openstreetmap.org/node/5717825255",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Le Regret",
+          "city": "Лондон, Великобритания",
+          "tag": "Бар",
+          "url": "https://www.instagram.com/leregret_bar/",
+          "source": "https://www.openstreetmap.org/node/5823918891",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Nandine",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/nandineuk/",
+          "source": "https://www.openstreetmap.org/node/5831004055",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Cup.PhoBun",
+          "city": "Лондон, Великобритания",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/cup.phobun/",
+          "source": "https://www.openstreetmap.org/node/6870973253",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "161 Bar Mleczny",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/161barmleczny/",
+          "source": "https://www.openstreetmap.org/node/7044025053",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Otomea Nail & Beauty Salon",
+          "city": "Лондон, Великобритания",
+          "tag": "Козметично студио",
+          "url": "https://www.instagram.com/otomea.nails/",
+          "source": "https://www.openstreetmap.org/node/7551857258",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Sin Nombre Studios",
+          "city": "Лондон, Великобритания",
+          "tag": "Татуировки",
+          "url": "https://www.instagram.com/sin_nombre_studios/",
+          "source": "https://www.openstreetmap.org/node/8039852985",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "The Wee Sister",
+          "city": "Лондон, Великобритания",
+          "tag": "Бар",
+          "url": "https://www.instagram.com/weesisterchelsea/",
+          "source": "https://www.openstreetmap.org/node/8202853199",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Fig House",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/thefighousecafe/",
+          "source": "https://www.openstreetmap.org/node/8221896517",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "The Works Cafe",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/theworkscafeldn/",
+          "source": "https://www.openstreetmap.org/node/8328784914",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Shankey's",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/shankeys.hackney/",
+          "source": "https://www.openstreetmap.org/node/8345300717",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Bake Street",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/bakestreetldn/",
+          "source": "https://www.openstreetmap.org/node/8377745547",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Wok n' Grill",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/wokandgrilluk/",
+          "source": "https://www.openstreetmap.org/node/8462348036",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Brixton Street Gym",
+          "city": "Лондон, Великобритания",
+          "tag": "Фитнес",
+          "url": "https://www.instagram.com/BrixtonStreetGym/",
+          "source": "https://www.openstreetmap.org/node/8651374371",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "21 Sid Tarot & Coffee",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/21_tarot_and_coffee/",
+          "source": "https://www.openstreetmap.org/node/8669391506",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Pockets",
+          "city": "Лондон, Великобритания",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/pockets_uk/",
+          "source": "https://www.openstreetmap.org/node/8669391510",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Bunch Hackney",
+          "city": "Лондон, Великобритания",
+          "tag": "Цветарски магазин",
+          "url": "https://www.instagram.com/bunchhackney/",
+          "source": "https://www.openstreetmap.org/node/8808764226",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Unity Cafe",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/unitycafeleytonstone/",
+          "source": "https://www.openstreetmap.org/node/8895970264",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Forno Brixton",
+          "city": "Лондон, Великобритания",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/fornobrixton/",
+          "source": "https://www.openstreetmap.org/node/9082973518",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Bandito Burger",
+          "city": "Лондон, Великобритания",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/banditoburger/",
+          "source": "https://www.openstreetmap.org/node/9103441217",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Casa Jardim",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/casajardimlondon/",
+          "source": "https://www.openstreetmap.org/node/9172365417",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Thingy Cafe",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/thingypeople/",
+          "source": "https://www.openstreetmap.org/node/9460835476",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Joiners Arms",
+          "city": "Лондон, Великобритания",
+          "tag": "Пъб",
+          "url": "https://www.instagram.com/joinersarms.se13/",
+          "source": "https://www.openstreetmap.org/node/9607793865",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Wenoc",
+          "city": "Лондон, Великобритания",
+          "tag": "Фризьорски салон",
+          "url": "https://www.instagram.com/wenoc_uk/",
+          "source": "https://www.openstreetmap.org/node/9713799174",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Bakehouse by Signorelli",
+          "city": "Лондон, Великобритания",
+          "tag": "Пекарна",
+          "url": "https://www.instagram.com/bakehouse_by_signorelli/",
+          "source": "https://www.openstreetmap.org/node/9904646758",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Boys 'n' Berry",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/boysnberry_london/",
+          "source": "https://www.openstreetmap.org/node/9907991264",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "The Lowback",
+          "city": "Лондон, Великобритания",
+          "tag": "Бар",
+          "url": "https://www.instagram.com/thelowbackbar/",
+          "source": "https://www.openstreetmap.org/node/10034149592",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Veli's Grooming",
+          "city": "Лондон, Великобритания",
+          "tag": "Фризьорски салон",
+          "url": "https://www.instagram.com/velisgrooming/",
+          "source": "https://www.openstreetmap.org/node/10068538732",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "The Real Turkish",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/therealturkishcatford/",
+          "source": "https://www.openstreetmap.org/node/10092095486",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Calm Indian Cow",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/calmindiancow/",
+          "source": "https://www.openstreetmap.org/node/10094817176",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Mare Street Market Deli",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/msmdeli/",
+          "source": "https://www.openstreetmap.org/node/10135746291",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Eighty’s Kitchen",
+          "city": "Лондон, Великобритания",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/eightyskitchen/",
+          "source": "https://www.openstreetmap.org/node/10166842911",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Happy Nails",
+          "city": "Лондон, Великобритания",
+          "tag": "Козметично студио",
+          "url": "https://www.instagram.com/happynails123woolwichroad/",
+          "source": "https://www.openstreetmap.org/node/10253245700",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Mara Coffee",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/mara.coffee/",
+          "source": "https://www.openstreetmap.org/node/10253435803",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Blackheath Nails Spa",
+          "city": "Лондон, Великобритания",
+          "tag": "Козметично студио",
+          "url": "https://www.instagram.com/blackheathnailspa/",
+          "source": "https://www.openstreetmap.org/node/10253435806",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Lady Deni Brunch",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/ladydenibrunch/",
+          "source": "https://www.openstreetmap.org/node/10253439654",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Faith Kitchen",
+          "city": "Лондон, Великобритания",
+          "tag": "Ресторант",
+          "url": "https://www.instagram.com/the.faith.kitchen/",
+          "source": "https://www.openstreetmap.org/node/10253439675",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Greenwich Morning",
+          "city": "Лондон, Великобритания",
+          "tag": "Кафене",
+          "url": "https://www.instagram.com/greenwichmorning/",
+          "source": "https://www.openstreetmap.org/node/10266440513",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Pop'n Pier",
+          "city": "Лондон, Великобритания",
+          "tag": "Бързо хранене",
+          "url": "https://www.instagram.com/thepier.greenwich/",
+          "source": "https://www.openstreetmap.org/node/10266440514",
+          "kind": "ig",
+          "date": 1798545365
+        },
+        {
+          "title": "Gifts from the Himalaya",
+          "city": "Лондон, Великобритания",
+          "tag": "Бутик",
+          "url": "https://www.instagram.com/giftsfromthehimalaya/",
+          "source": "https://www.openstreetmap.org/node/10266440605",
+          "kind": "ig",
+          "date": 1798545365
+        }
+      ]
+    },
+    "Чикаго": {
+      "at": 1798545365,
+      "items": [
+        {
+          "title": "Julzfamousbling",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798416000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118894",
+          "url": "https://www.google.com/maps/search/?api=1&query=Julzfamousbling%20Chicago%2060607"
+        },
+        {
+          "title": "Uptown Flow Hair Salon",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798416000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3108423",
+          "url": "https://www.google.com/maps/search/?api=1&query=UPTOWN%20FLOW%20HAIR%20SALON%20Chicago%2060640"
+        },
+        {
+          "title": "Smile And Be Happy",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798070400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113453",
+          "url": "https://www.google.com/maps/search/?api=1&query=SMILE%20AND%20BE%20HAPPY%20Chicago%2060639"
+        },
+        {
+          "title": "The Heritage Brand Llc",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798070400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119023",
+          "url": "https://www.google.com/maps/search/?api=1&query=The%20Heritage%20Brand%20LLC%20Chicago%2060607"
+        },
+        {
+          "title": "Insane Cutz & Styles",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797984000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3100008",
+          "url": "https://www.google.com/maps/search/?api=1&query=INSANE%20CUTZ%20%26%20STYLES%20Chicago%2060653"
+        },
+        {
+          "title": "Every Now & Then Retail & Resource Company",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797984000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3104689",
+          "url": "https://www.google.com/maps/search/?api=1&query=EVERY%20NOW%20%26%20THEN%20RETAIL%20%26%20RESOURCE%20COMPANY%20Chicago%2060622"
+        },
+        {
+          "title": "Arch Amenities Group",
+          "tag": "Фитнес",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797984000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3015853",
+          "url": "https://www.google.com/maps/search/?api=1&query=ARCH%20AMENITIES%20GROUP%20Chicago%2060601"
+        },
+        {
+          "title": "Del Sur Bakery",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797984000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113739",
+          "url": "https://www.google.com/maps/search/?api=1&query=DEL%20SUR%20BAKERY%20Chicago%2060625"
+        },
+        {
+          "title": "Yellowblu Beauty House",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797897600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118729",
+          "url": "https://www.google.com/maps/search/?api=1&query=YELLOWBLU%20BEAUTY%20HOUSE%20Chicago%2060657"
+        },
+        {
+          "title": "Buffalo Wild Wings Go",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797897600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113675",
+          "url": "https://www.google.com/maps/search/?api=1&query=BUFFALO%20WILD%20WINGS%20GO%20Chicago%2060638"
+        },
+        {
+          "title": "Galapagos Family Hair Cut",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797811200,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3114072",
+          "url": "https://www.google.com/maps/search/?api=1&query=GALAPAGOS%20FAMILY%20HAIR%20CUT%20Chicago%2060639"
+        },
+        {
+          "title": "Amor Pilates Incorporated",
+          "tag": "Фитнес",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797811200,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118900",
+          "url": "https://www.google.com/maps/search/?api=1&query=AMOR%20PILATES%20INCORPORATED%20Chicago%2060641"
+        },
+        {
+          "title": "Moon Bowls",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797811200,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3108741",
+          "url": "https://www.google.com/maps/search/?api=1&query=moon%20bowls%20Chicago%2060612"
+        },
+        {
+          "title": "Mr. Appliance Of West Loop",
+          "tag": "Ремонт на уреди",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797552000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118715",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mr.%20Appliance%20of%20West%20Loop%20Chicago%2060606"
+        },
+        {
+          "title": "Molly'S Cupcakes",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797552000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3095766",
+          "url": "https://www.google.com/maps/search/?api=1&query=MOLLY%27S%20CUPCAKES%20Chicago%2060601"
+        },
+        {
+          "title": "Todays Look",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797552000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3103885",
+          "url": "https://www.google.com/maps/search/?api=1&query=TODAYS%20LOOK%20Chicago%2060641"
+        },
+        {
+          "title": "Gentlemen Jack Salon For Men",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797552000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118746",
+          "url": "https://www.google.com/maps/search/?api=1&query=GENTLEMEN%20JACK%20SALON%20FOR%20MEN%20Chicago%2060610"
+        },
+        {
+          "title": "Lokos Appliance Depot",
+          "tag": "Ремонт на уреди",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797552000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118810",
+          "url": "https://www.google.com/maps/search/?api=1&query=LOKOS%20APPLIANCE%20DEPOT%20Chicago%2060639"
+        },
+        {
+          "title": "Beauty Vibez Studio Llc",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797465600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118712",
+          "url": "https://www.google.com/maps/search/?api=1&query=BEAUTY%20VIBEZ%20STUDIO%20LLC%20Chicago%2060641"
+        },
+        {
+          "title": "Windy City Gyros",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797465600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3104898",
+          "url": "https://www.google.com/maps/search/?api=1&query=WINDY%20CITY%20GYROS%20Chicago%2060609"
+        },
+        {
+          "title": "El Lacreo Barbershop Llc",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797465600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118755",
+          "url": "https://www.google.com/maps/search/?api=1&query=EL%20LACREO%20BARBERSHOP%20LLC%20Chicago%2060634"
+        },
+        {
+          "title": "Amazing Lights Inc.,",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797465600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3100334",
+          "url": "https://www.google.com/maps/search/?api=1&query=AMAZING%20LIGHTS%20INC.%2C%20Chicago%2060606"
+        },
+        {
+          "title": "Supreme Team Barber And Beauty Studio",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797465600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113589",
+          "url": "https://www.google.com/maps/search/?api=1&query=Supreme%20team%20barber%20and%20beauty%20Studio%20Chicago%2060623"
+        },
+        {
+          "title": "El Bojaso Nica Restaurant, Inc",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797379200,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113643",
+          "url": "https://www.google.com/maps/search/?api=1&query=EL%20BOJASO%20NICA%20RESTAURANT%2C%20INC%20Chicago%2060634"
+        },
+        {
+          "title": "Colombia Bonita",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797379200,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113581",
+          "url": "https://www.google.com/maps/search/?api=1&query=COLOMBIA%20BONITA%20Chicago%2060609"
+        },
+        {
+          "title": "The Uncommon Studio Llc",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797292800,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3114004",
+          "url": "https://www.google.com/maps/search/?api=1&query=The%20Uncommon%20Studio%20LLC%20Chicago%2060625"
+        }
+      ]
+    },
+    "WordPress Jobs": {
+      "at": 1798545365,
+      "items": [
+        {
+          "title": "Website developer freelancer",
+          "city": "WordPress Jobs",
+          "tag": "Изработка на сайт",
+          "date": 1797574955,
+          "url": "https://jobs.wordpress.net/job/website-developer-freelancer/",
+          "source": "https://jobs.wordpress.net/job/website-developer-freelancer/",
+          "kind": "request"
+        },
+        {
+          "title": "WordPress & Elementor Developer for VPS Hosting Website",
+          "city": "WordPress Jobs",
+          "tag": "Изработка на сайт",
+          "date": 1796761150,
+          "url": "https://jobs.wordpress.net/job/wordpress-elementor-developer-for-vps-hosting-website/",
+          "source": "https://jobs.wordpress.net/job/wordpress-elementor-developer-for-vps-hosting-website/",
+          "kind": "request"
+        }
+      ]
+    },
+    "Reddit": {
+      "at": 0,
+      "items": [],
+      "failed": true
+    }
+  },
   "feeds": {
     "Freelancer": 26,
     "PeoplePerHour": 6
