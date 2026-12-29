@@ -1,0 +1,297 @@
+{
+  "time": 1798544816,
+  "feeds": {
+    "Freelancer": 26,
+    "PeoplePerHour": 6
+  },
+  "items": [
+    {
+      "name": "Freelancer",
+      "title": "Dynamic Nail Salon Store Website",
+      "date": 1798544694,
+      "url": "https://www.freelancer.com/projects/web-development/Dynamic-Nail-Salon-Store-Website",
+      "price": "30–250 USD",
+      "tag": "Онлайн магазин",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Consultant and Speaker Website",
+      "date": 1798536832,
+      "url": "https://www.freelancer.com/projects/web-design/Consultant-Speaker-Website",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Modern Responsive Services Landing Page",
+      "date": 1798532919,
+      "url": "https://www.freelancer.com/projects/web-development/Modern-Responsive-Services-Landing-Page",
+      "price": "400–750 INR/h",
+      "tag": "Целева страница",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "IT Software Solutions Website Design",
+      "date": 1798523785,
+      "url": "https://www.freelancer.com/projects/web-design/Software-Solutions-Website-Design",
+      "price": "600–1500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Premium Marble Homepage & Promo Video",
+      "date": 1798519749,
+      "url": "https://www.freelancer.com/projects/video-editing/Premium-Marble-Homepage-Promo-Video",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Complete Small Business Website Redesign",
+      "date": 1798496466,
+      "url": "https://www.freelancer.com/projects/web-design/Complete-Small-Business-Website-Redesign",
+      "price": "750–1500 USD",
+      "tag": "Редизайн",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Business Website With Photo Video Gallery",
+      "date": 1798487818,
+      "url": "https://www.freelancer.com/projects/web-design/Business-Website-With-Photo-Video",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Ecommerce Website for Physical Products",
+      "date": 1798480574,
+      "url": "https://www.freelancer.com/projects/web-design/Ecommerce-Website-for-Physical-Products",
+      "price": "750–1500 USD",
+      "tag": "Онлайн магазин",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Restaurant & Lounge Booking Website",
+      "date": 1798478534,
+      "url": "https://www.freelancer.com/projects/web-development/Restaurant-Lounge-Booking-Website",
+      "price": "30–250 EUR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build an Online Shopping Website",
+      "date": 1798473636,
+      "url": "https://www.freelancer.com/projects/web-development/Build-Online-Shopping-Website",
+      "price": "12500–37500 INR",
+      "tag": "Онлайн магазин",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build ShopMitra Ecommerce Website",
+      "date": 1798465243,
+      "url": "https://www.freelancer.com/projects/ecommerce/Build-ShopMitra-Ecommerce-Website",
+      "price": "750–1250 INR/h",
+      "tag": "Онлайн магазин",
+      "score": 100
+    },
+    {
+      "name": "PeoplePerHour",
+      "title": "Web design",
+      "date": 1798520813,
+      "url": "https://www.peopleperhour.com/freelance-jobs/web-design-4535960",
+      "price": "",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Watercolor Art Card E-commerce Site",
+      "date": 1798490053,
+      "url": "https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site",
+      "price": "20–50 USD/h",
+      "tag": "Онлайн магазин",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Improve Existing Website or App",
+      "date": 1798486414,
+      "url": "https://www.freelancer.com/projects/web-development/Improve-Existing-Website-App",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Photography Exhibition Website Development",
+      "date": 1798476289,
+      "url": "https://www.freelancer.com/projects/web-development/Photography-Exhibition-Website",
+      "price": "20–250 GBP",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build Job Description Creator Website",
+      "date": 1798473377,
+      "url": "https://www.freelancer.com/projects/web-development/Build-Job-Description-Creator-Website",
+      "price": "750–1250 INR/h",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Full-Stack Service Booking Website",
+      "date": 1798481182,
+      "url": "https://www.freelancer.com/projects/full-stack-development/Full-Stack-Service-Booking-Website",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Party Rental WordPress Booking Site",
+      "date": 1798479859,
+      "url": "https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "WordPress Business Website Development",
+      "date": 1798459541,
+      "url": "https://www.freelancer.com/projects/web-development/WordPress-Business-Website-Development-40886930",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Mobile-Friendly Business Website Build",
+      "date": 1798451003,
+      "url": "https://www.freelancer.com/projects/web-development/Mobile-Friendly-Business-Website-Build",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Subject: Request for a Quote – WordPress Homepage Design (Newspaper Theme)",
+      "date": 1798539593,
+      "url": "https://www.freelancer.com/projects/wordpress-design/Subject-Request-for-Quote-WordPress",
+      "price": "30–250 EUR",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "PeoplePerHour",
+      "title": "create a wordpress website",
+      "date": 1798526008,
+      "url": "https://www.peopleperhour.com/freelance-jobs/create-a-wordpress-website-4536012",
+      "price": "",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Editorial website",
+      "date": 1798525437,
+      "url": "https://www.freelancer.com/projects/ui-design/Sombra-House",
+      "price": "15–25 AUD/h",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Haridwar Kumbh 2027 WordPress Landing Page",
+      "date": 1798521261,
+      "url": "https://www.freelancer.com/projects/seo/Haridwar-Kumbh-WordPress-Landing-Page",
+      "price": "600–650 INR",
+      "tag": "Целева страница",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Website Development with Admin Panel",
+      "date": 1798519759,
+      "url": "https://www.freelancer.com/projects/web-development/Website-Development-with-Admin-Panel",
+      "price": "600–1500 INR",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Professional Recruitment Agency Website",
+      "date": 1798455853,
+      "url": "https://www.freelancer.com/projects/web-design/Professional-Recruitment-Agency-Website-40886849",
+      "price": "1000–3000 INR",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Create Larissa Cortez Website",
+      "date": 1798454235,
+      "url": "https://www.freelancer.com/projects/web-design/Create-Larissa-Cortez-Website",
+      "price": "15–25 USD/h",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "PeoplePerHour",
+      "title": "PHARMACY WEBSITE AND APP",
+      "date": 1798108587,
+      "url": "https://www.peopleperhour.com/freelance-jobs/pharmacy-website-and-app-4535757",
+      "price": "",
+      "tag": "Уебсайт",
+      "score": 65
+    },
+    {
+      "name": "Freelancer",
+      "title": "Customer-Focused Website Development",
+      "date": 1798454074,
+      "url": "https://www.freelancer.com/projects/web-design/Customer-Focused-Website-Development",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 60
+    },
+    {
+      "name": "PeoplePerHour",
+      "title": "Website Development and Full-Stack Web Application Development",
+      "date": 1798440536,
+      "url": "https://www.peopleperhour.com/freelance-jobs/website-development-and-full-stack-web-application-developme-4535887",
+      "price": "",
+      "tag": "Уебсайт",
+      "score": 50
+    },
+    {
+      "name": "PeoplePerHour",
+      "title": "Full-Stack E-commerce Website Development",
+      "date": 1798176108,
+      "url": "https://www.peopleperhour.com/freelance-jobs/full-stack-e-commerce-website-development-4535828",
+      "price": "",
+      "tag": "Онлайн магазин",
+      "score": 50
+    },
+    {
+      "name": "PeoplePerHour",
+      "title": "Shopify Website Completion & Store Setup",
+      "date": 1798102078,
+      "url": "https://www.peopleperhour.com/freelance-jobs/shopify-website-completion-store-setup-4535711",
+      "price": "",
+      "tag": "Онлайн магазин",
+      "score": 50
+    }
+  ]
+}
