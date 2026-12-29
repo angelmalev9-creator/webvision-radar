@@ -1,0 +1,39 @@
+from pathlib import Path
+import json,shutil,datetime
+base='https://angelmalev9-creator.github.io/webvision-radar/'
+out=Path('public')
+out.mkdir(exist_ok=True)
+niches=[
+['restaurant','Restaurant','rest-burger','Good food starts with a clear menu.','Olive & Oak','Austin','Wood-fired pizza','View the menu','Show a short menu with prices and dietary notes. Add opening hours, directions and a table request button.','Can I see the menu?','Keep your menu readable on a phone. List the dish, price and allergens in text so guests can check before they travel.','Where do I book?','Place the reservation link next to opening hours. Explain whether guests are booking instantly or sending a request.','menu, hours and reservations'],
+['hair-salon','Hair salon','beauty-hair','Turn portfolio views into appointments.','Willow Studio','London','Curly cuts and colour','Request an appointment','Show a service list with starting prices and duration, a gallery with approved photos and a clear booking link.','How much will it cost?','Show a starting price and duration for each service. Explain when colour treatments require a consultation.','What should I book?','Add a simple first-visit option for new clients and link directly to the right appointment type.','services, prices and bookings'],
+['auto-repair','Auto repair','auto-garage','Help drivers request the right repair.','Northline Auto','Miami','Brake service and diagnostics','Request an estimate','Show common repairs, opening hours, service area and a quote form asking for make, model, year and symptoms.','Do you service my vehicle?','List the makes and vehicle types you actually work on. Separate routine maintenance from specialist repairs.','Can I get a quote?','Ask for year, make, model and a short description. Explain if an inspection is needed before quoting.','services, location and estimates']]
+for x in niches:shutil.copy(x[2]+'.webp',out)
+for f in ['brand.png','kit.js','kit.css']:shutil.copy(f,out)
+def link(slug):return slug+'-website-builder.html'
+def cards():
+ return ''.join(f'<a class="card" href="{link(s)}"><img width="800" height="600" alt="{name} example in Bulgarian" src="{img}.webp"><h3>{name} ↗</h3><p>{line}</p></a>' for s,name,img,line,*_ in niches)
+def cta(key):return 'https://app.webvision-bg.com/en?utm_source=webvision_radar&amp;utm_medium=referral&amp;utm_campaign='+key+'#describe-your-business'
+def page(file,title,desc,body):
+ url=base+file
+ content=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | WebVision</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://app.webvision-bg.com/brand/share-en.jpg"><link rel="stylesheet" href="kit.css"><script defer src="kit.js"></script></head><body><main><nav><a href="tools.html"><img src="brand.png" width="136" height="42" alt="WebVision"></a><a href="website-cost-calculator.html">Cost calculator</a><a class="btn" href="{cta('nav')}">Build a site ↗</a></nav>{body}<section><h2>Explore website examples</h2><p>Live WebVision designs shown in Bulgarian. Create your own brief in English.</p><div class="grid">{cards()}</div></section><footer>WebVision · <a href="tools.html">Free tools</a> · <a href="https://app.webvision-bg.com/en/privacy">Privacy</a> · <a href="https://app.webvision-bg.com/en#pricing">Current pricing</a></footer></main></body></html>'''
+ (out/file).write_text(content)
+page('tools.html','Free homepage copy and Instagram bio tools','Create a homepage headline, Instagram bio and website brief for your restaurant, salon or auto repair business. No signup required.','''<header><b>FREE BUSINESS TOOLS</b><h1>What should your<br>website <em>say?</em></h1><p>Pick your business. Get a headline, an Instagram bio and a website brief you can use today.</p><div class="buttons">''' + ''.join(f'<a class="btn" href="{link(x[0])}">{x[1]} →</a>' for x in niches)+'''</div><small>No account or card required. Your answers stay in this browser.</small></header><aside><h3>Would a website pay for itself?</h3><a href="website-cost-calculator.html">Calculate your break-even point →</a></aside>''')
+for x in niches:
+ slug,name,img,line,biz,city,service,action,brief,q1,a1,q2,a2,topics=x
+ page(link(slug),name+' website builder — free copy generator',f'Plan your {name.lower()} website with a custom headline, bio and brief covering {topics}.',f'''
+ <section><b>FREE COPY GENERATOR</b><h1>{name} website<br><em>starter kit</em></h1><p>{line} Edit the example to see your own copy.</p></section>
+ <div class="split"><div class="box"><label>Business name<input id="biz" maxlength="48" placeholder="{biz}"></label><label>City or neighborhood<input id="city" maxlength="35" placeholder="{city}"></label><label>Signature service<input id="service" maxlength="65" placeholder="{service}"></label><small>Blank fields use sample details. No information is submitted.</small></div>
+ <div class="box blue"><b>HOMEPAGE PREVIEW</b><h2 id="headline"></h2><p id="subtitle"></p><span id="action">{action}</span></div></div>
+ <section class="box"><h3>Instagram bio</h3><p id="bio"></p><button data-copy="bio">Copy bio</button><h3>Website brief</h3><p id="brief" data-tips="{brief}"></p><button data-copy="brief">Copy brief</button> <a class="btn" href="{cta(slug)}" target="_blank" rel="noopener">Open WebVision ↗</a><small>Copy the brief, then paste it into WebVision to generate a site. Preview free. Publishing starts at €19/month.</small></section>
+ <h2>What visitors want to know</h2><h3>{q1}</h3><p>{a1}</p><h3>{q2}</h3><p>{a2}</p><a href="https://app.webvision-bg.com/template/{img}">See the {name.lower()} design ↗</a>''')
+page('website-cost-calculator.html','Website cost calculator for small businesses','Estimate monthly website costs and see how many new sales would cover them. Adjust the subscription, setup cost and profit per customer.','''
+<section><b>FREE COST CALCULATOR</b><h1>How many sales<br><em>cover your site?</em></h1><p>Use your profit after variable costs. This estimates break-even, not future sales.</p></section>
+<div class="split"><div class="box"><label>Monthly site cost (€)<input id="monthly" type="number" min="0" max="1000000" value="19" step="0.01"></label><label>One-time setup cost (€)<input id="setup" type="number" min="0" max="1000000" value="0" step="0.01"></label><label>Profit per new sale (€)<input id="profit" type="number" min="0.01" max="1000000" value="30" step="0.01"></label></div><div class="box blue" aria-live="polite"><b>FIRST YEAR</b><h2 id="result"></h2><p id="cost"></p></div></div><section><h2>How the calculation works</h2><p>Multiply monthly costs by 12, add setup fees and divide by profit per sale. Round up to a whole sale. At €19 per month with no setup fee and €30 profit per sale, eight extra sales cover the first year. Include any domain or add-on costs in your inputs.</p><a class="btn" href="'''+cta('calculator')+'''">Preview your website ↗</a></section>''')
+urls=['tools.html','website-cost-calculator.html']+[link(x[0]) for x in niches]
+(out/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+base+x+'</loc></url>' for x in urls)+'</urlset>')
+idx=out/'index.html'
+day=datetime.datetime.now(datetime.timezone.utc).date().toordinal()
+n=niches[day%3]
+q,a=n[9:11] if (day//3)%2 else n[11:13]
+draft=f'<section style="display:block;background:white;padding:20px;border-radius:20px;margin-top:18px"><b>Идея за публикация днес · {n[1]}</b><p>{q} {a} Try the free {n[1].lower()} website starter kit → {base}{link(n[0])}</p><a href="tools.html">Безплатни инструменти ↗</a></section>'
+idx.write_text(idx.read_text().replace('<main>','<main> '+draft,1))
