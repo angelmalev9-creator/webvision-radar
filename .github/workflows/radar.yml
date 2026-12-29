@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '12,42 * * * *'
+
   push:
     branches: [main]
 permissions:
@@ -29,6 +30,9 @@ jobs:
           git push
           mkdir public
           cp index.html data.json public/
+          python3 growth.py
+          node --check public/kit.js
+          test -s public/tools.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
