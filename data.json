@@ -1,5 +1,5 @@
 {
-  "time": 1798545495,
+  "time": 1798547029,
   "sources": {
     "Маями": {
       "at": 1798545365,
@@ -1096,15 +1096,6 @@
     },
     {
       "name": "Freelancer",
-      "title": "WordPress Business Website Development",
-      "date": 1798459541,
-      "url": "https://www.freelancer.com/projects/web-development/WordPress-Business-Website-Development-40886930",
-      "price": "1500–12500 INR",
-      "tag": "Уебсайт",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
       "title": "Mobile-Friendly Business Website Build",
       "date": 1798451003,
       "url": "https://www.freelancer.com/projects/web-development/Mobile-Friendly-Business-Website-Build",
@@ -1174,6 +1165,15 @@
       "price": "15–25 USD/h",
       "tag": "Уебсайт",
       "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "WordPress Business Website Development",
+      "date": 1798459541,
+      "url": "https://www.freelancer.com/projects/web-development/WordPress-Business-Website-Development-40886930",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 70
     },
     {
       "name": "PeoplePerHour",
