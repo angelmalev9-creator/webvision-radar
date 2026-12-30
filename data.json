@@ -1,5 +1,5 @@
 {
-  "time": 1798619749,
+  "time": 1798648143,
   "sources": {
     "Маями": {
       "at": 1798545365,
@@ -148,7 +148,8 @@
           "kind": "ig",
           "date": 1798545365
         }
-      ]
+      ],
+      "failed": true
     },
     "Лондон": {
       "at": 1798545365,
@@ -657,11 +658,39 @@
           "kind": "ig",
           "date": 1798545365
         }
-      ]
+      ],
+      "failed": true
     },
     "Чикаго": {
-      "at": 1798619749,
+      "at": 1798648143,
       "items": [
+        {
+          "title": "Mother Day Cleaning Llc",
+          "tag": "Почистване",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798502400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119090",
+          "url": "https://www.google.com/maps/search/?api=1&query=MOTHER%20DAY%20CLEANING%20LLC%20Chicago%2060641"
+        },
+        {
+          "title": "Parker Nail Salon",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798502400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119029",
+          "url": "https://www.google.com/maps/search/?api=1&query=PARKER%20NAIL%20SALON%20Chicago%2060617"
+        },
+        {
+          "title": "Haley'S African Hair Braiding Llc",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798502400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119079",
+          "url": "https://www.google.com/maps/search/?api=1&query=HALEY%27S%20AFRICAN%20HAIR%20BRAIDING%20LLC%20Chicago%2060649"
+        },
         {
           "title": "Julzfamousbling",
           "tag": "Салон за красота",
@@ -1021,38 +1050,11 @@
           "date": 1796860800,
           "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113598",
           "url": "https://www.google.com/maps/search/?api=1&query=ALLURE%20BEAUTY%20SPA%20Chicago%2060608"
-        },
-        {
-          "title": "Goddess And The Baker Bake House",
-          "tag": "Заведение",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1796860800,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3099870",
-          "url": "https://www.google.com/maps/search/?api=1&query=GODDESS%20AND%20THE%20BAKER%20BAKE%20HOUSE%20Chicago%2060612"
-        },
-        {
-          "title": "Sodexo America, Llc",
-          "tag": "Заведение",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1796860800,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3096175",
-          "url": "https://www.google.com/maps/search/?api=1&query=SODEXO%20AMERICA%2C%20LLC%20Chicago%2060606"
-        },
-        {
-          "title": "Arsova Salon",
-          "tag": "Салон за красота",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1796860800,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113959",
-          "url": "https://www.google.com/maps/search/?api=1&query=ARSOVA%20SALON%20Chicago%2060654"
         }
       ]
     },
     "WordPress Jobs": {
-      "at": 1798619749,
+      "at": 1798648143,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1072,25 +1074,52 @@
     }
   },
   "feeds": {
-    "Freelancer": 33,
-    "PeoplePerHour": 4
+    "Freelancer": 34,
+    "PeoplePerHour": 5
   },
   "items": [
     {
       "name": "Freelancer",
-      "title": "UI/UX Design for a Local Salon Appointment Booking Website",
-      "date": 1798614729,
-      "url": "https://www.freelancer.com/projects/ui-design/Design-for-Local-Salon-Appointment",
-      "price": "100–150 USD",
+      "title": "Local Business Directory Website",
+      "date": 1798637253,
+      "url": "https://www.freelancer.com/projects/web-development/Local-Business-Directory-Website",
+      "price": "600–1500 INR",
       "tag": "Уебсайт",
       "score": 100
     },
     {
       "name": "Freelancer",
       "title": "Solar Consultation Booking Website",
-      "date": 1798611496,
+      "date": 1798625549,
       "url": "https://www.freelancer.com/projects/web-development/Solar-Consultation-Booking-Website",
       "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Interactive 3D Luxury Hotel Website",
+      "date": 1798622506,
+      "url": "https://www.freelancer.com/projects/3d-design/Interactive-Luxury-Hotel-Website",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Local Business Website and SEO",
+      "date": 1798621373,
+      "url": "https://www.freelancer.com/projects/web-design/Local-Business-Website-SEO",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "UI/UX Design for a Local Salon Appointment Booking Website",
+      "date": 1798614729,
+      "url": "https://www.freelancer.com/projects/ui-design/Design-for-Local-Salon-Appointment",
+      "price": "100–150 USD",
       "tag": "Уебсайт",
       "score": 100
     },
@@ -1150,29 +1179,83 @@
     },
     {
       "name": "Freelancer",
-      "title": "Business Information Website Development",
-      "date": 1798559329,
-      "url": "https://www.freelancer.com/projects/web-development/Business-Information-Website-Development-40888618",
+      "title": "Build Interactive Movie Discovery Website",
+      "date": 1798646426,
+      "url": "https://www.freelancer.com/projects/web-development/Build-Interactive-Movie-Discovery",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Devotional YouTube Video Website",
+      "date": 1798644971,
+      "url": "https://www.freelancer.com/projects/web-design/Devotional-YouTube-Video-Website",
       "price": "1500–12500 INR",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Consultant and Speaker Website",
-      "date": 1798536832,
-      "url": "https://www.freelancer.com/projects/web-design/Consultant-Speaker-Website",
+      "title": "Remove Mugshot From News Website",
+      "date": 1798644247,
+      "url": "https://www.freelancer.com/projects/data-analysis/Remove-Mugshot-From-News-Website",
       "price": "250–750 USD",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Offline Project Management Website Development At site Nashik",
-      "date": 1798615404,
-      "url": "https://www.freelancer.com/projects/css/Offline-Project-Management-Website",
-      "price": "250000–500000 INR",
+      "title": "UK Retail Ecommerce Website Setup",
+      "date": 1798641463,
+      "url": "https://www.freelancer.com/projects/website-development/Retail-Ecommerce-Website-Setup",
+      "price": "20–250 GBP",
+      "tag": "Онлайн магазин",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build Physical Products Ecommerce Store",
+      "date": 1798640671,
+      "url": "https://www.freelancer.com/projects/web-development/Build-Physical-Products-Ecommerce-Store",
+      "price": "600–1500 INR",
+      "tag": "Онлайн магазин",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Elementor Website Modernization",
+      "date": 1798640627,
+      "url": "https://www.freelancer.com/projects/elementor/Elementor-Website-Modernization",
+      "price": "250–750 GBP",
       "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Redesign Robotics AI Website for Leads",
+      "date": 1798638939,
+      "url": "https://www.freelancer.com/projects/web-design/Redesign-Robotics-Website-for-Leads",
+      "price": "250–750 USD",
+      "tag": "Редизайн",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Blog or News Website Development",
+      "date": 1798630250,
+      "url": "https://www.freelancer.com/projects/web-development/Blog-News-Website-Development",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Pastel-Themed Kids Ecommerce Website",
+      "date": 1798626263,
+      "url": "https://www.freelancer.com/projects/web-development/Pastel-Themed-Kids-Ecommerce-Website",
+      "price": "1500–12500 INR",
+      "tag": "Онлайн магазин",
       "score": 90
     },
     {
@@ -1231,73 +1314,10 @@
     },
     {
       "name": "Freelancer",
-      "title": "Premium Multi-Page Booking Website",
-      "date": 1798562193,
-      "url": "https://www.freelancer.com/projects/web-development/Premium-Multi-Page-Booking-Website",
-      "price": "1500–12500 INR",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Investor Website for Space Recycling",
-      "date": 1798561162,
-      "url": "https://www.freelancer.com/projects/web-development/Investor-Website-for-Space-Recycling",
-      "price": "250–750 USD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Informational Website Design",
-      "date": 1798557221,
-      "url": "https://www.freelancer.com/projects/web-design/Informational-Website-Design-40888570",
-      "price": "1500–12500 INR",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Creative Architecture Firm Website",
-      "date": 1798557117,
-      "url": "https://www.freelancer.com/projects/web-design/Creative-Architecture-Firm-Website",
-      "price": "100000–200000 INR",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
       "title": "Wix Recurring Service Booking Setup - leading to ongoing maintainance of website",
       "date": 1798562098,
       "url": "https://www.freelancer.com/projects/wix/Wix-Recurring-Service-Booking-Setup",
       "price": "20–250 GBP",
-      "tag": "Уебсайт",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
-      "title": "Modern Responsive Services Landing Page",
-      "date": 1798532919,
-      "url": "https://www.freelancer.com/projects/web-development/Modern-Responsive-Services-Landing-Page",
-      "price": "400–750 INR/h",
-      "tag": "Целева страница",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
-      "title": "IT Software Solutions Website Design",
-      "date": 1798523785,
-      "url": "https://www.freelancer.com/projects/web-design/Software-Solutions-Website-Design",
-      "price": "600–1500 INR",
-      "tag": "Уебсайт",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
-      "title": "Premium Marble Homepage & Promo Video",
-      "date": 1798519749,
-      "url": "https://www.freelancer.com/projects/video-editing/Premium-Marble-Homepage-Promo-Video",
-      "price": "12500–37500 INR",
       "tag": "Уебсайт",
       "score": 85
     },
@@ -1309,6 +1329,24 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 80
+    },
+    {
+      "name": "Freelancer",
+      "title": "Digital Product Website With Admin Panel",
+      "date": 1798646242,
+      "url": "https://www.freelancer.com/projects/css/Digital-Product-Website-With-Admin",
+      "price": "750–1250 INR/h",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Strategi Penghasilan dari Website",
+      "date": 1798633196,
+      "url": "https://www.freelancer.com/projects/business-consultant/Strategi-Penghasilan-dari-Website",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 75
     },
     {
       "name": "Freelancer",
@@ -1330,10 +1368,10 @@
     },
     {
       "name": "Freelancer",
-      "title": "Subject: Request for a Quote – WordPress Homepage Design (Newspaper Theme)",
-      "date": 1798539593,
-      "url": "https://www.freelancer.com/projects/wordpress-design/Subject-Request-for-Quote-WordPress",
-      "price": "30–250 EUR",
+      "title": "Investor Website for Space Recycling",
+      "date": 1798561162,
+      "url": "https://www.freelancer.com/projects/web-development/Investor-Website-for-Space-Recycling",
+      "price": "250–750 USD",
       "tag": "Уебсайт",
       "score": 75
     },
@@ -1345,15 +1383,6 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "WordPress + WooCommerce + WPRently Party Rental Site — No Booqable",
-      "date": 1798560331,
-      "url": "https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site",
-      "price": "250–750 USD",
-      "tag": "Онлайн магазин",
-      "score": 70
     },
     {
       "name": "Freelancer",
@@ -1375,30 +1404,12 @@
     },
     {
       "name": "Freelancer",
-      "title": "Editorial website",
-      "date": 1798525437,
-      "url": "https://www.freelancer.com/projects/ui-design/Sombra-House",
-      "price": "15–25 AUD/h",
-      "tag": "Уебсайт",
-      "score": 60
-    },
-    {
-      "name": "Freelancer",
-      "title": "Haridwar Kumbh 2027 WordPress Landing Page",
-      "date": 1798521261,
-      "url": "https://www.freelancer.com/projects/seo/Haridwar-Kumbh-WordPress-Landing-Page",
-      "price": "600–650 INR",
-      "tag": "Целева страница",
-      "score": 60
-    },
-    {
-      "name": "Freelancer",
-      "title": "Website Development with Admin Panel",
-      "date": 1798519759,
-      "url": "https://www.freelancer.com/projects/web-development/Website-Development-with-Admin-Panel",
-      "price": "600–1500 INR",
-      "tag": "Уебсайт",
-      "score": 60
+      "title": "WordPress + WooCommerce + WPRently Party Rental Site — No Booqable",
+      "date": 1798560331,
+      "url": "https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site",
+      "price": "250–750 USD",
+      "tag": "Онлайн магазин",
+      "score": 55
     },
     {
       "name": "PeoplePerHour",
@@ -1407,6 +1418,15 @@
       "url": "https://www.peopleperhour.com/freelance-jobs/website-development-and-full-stack-web-application-developme-4535887",
       "price": "",
       "tag": "Уебсайт",
+      "score": 50
+    },
+    {
+      "name": "PeoplePerHour",
+      "title": "Full-Stack E-commerce Website Development",
+      "date": 1798176108,
+      "url": "https://www.peopleperhour.com/freelance-jobs/full-stack-e-commerce-website-development-4535828",
+      "price": "",
+      "tag": "Онлайн магазин",
       "score": 50
     }
   ]
