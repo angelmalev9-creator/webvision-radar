@@ -1,5 +1,5 @@
 {
-  "time": 1798573990,
+  "time": 1798593521,
   "sources": {
     "Маями": {
       "at": 1798545365,
@@ -1052,7 +1052,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798573990,
+      "at": 1798593521,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1061,15 +1061,6 @@
           "date": 1797574955,
           "url": "https://jobs.wordpress.net/job/website-developer-freelancer/",
           "source": "https://jobs.wordpress.net/job/website-developer-freelancer/",
-          "kind": "request"
-        },
-        {
-          "title": "WordPress & Elementor Developer for VPS Hosting Website",
-          "city": "WordPress Jobs",
-          "tag": "Изработка на сайт",
-          "date": 1796761150,
-          "url": "https://jobs.wordpress.net/job/wordpress-elementor-developer-for-vps-hosting-website/",
-          "source": "https://jobs.wordpress.net/job/wordpress-elementor-developer-for-vps-hosting-website/",
           "kind": "request"
         }
       ]
@@ -1081,10 +1072,28 @@
     }
   },
   "feeds": {
-    "Freelancer": 31,
+    "Freelancer": 35,
     "PeoplePerHour": 6
   },
   "items": [
+    {
+      "name": "Freelancer",
+      "title": "Simple Engineering Services Website",
+      "date": 1798590941,
+      "url": "https://www.freelancer.com/projects/web-design/Simple-Engineering-Services-Website",
+      "price": "2–8 CAD/h",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Dental Clinic Information Website",
+      "date": 1798584122,
+      "url": "https://www.freelancer.com/projects/php/Dental-Clinic-Information-Website",
+      "price": "15–25 USD/h",
+      "tag": "Уебсайт",
+      "score": 100
+    },
     {
       "name": "Freelancer",
       "title": "Dental Clinic Information Website",
@@ -1159,21 +1168,30 @@
     },
     {
       "name": "Freelancer",
-      "title": "Complete Small Business Website Redesign",
-      "date": 1798496466,
-      "url": "https://www.freelancer.com/projects/web-design/Complete-Small-Business-Website-Redesign",
-      "price": "750–1500 USD",
+      "title": "Danish Music Festival Website Redesign",
+      "date": 1798586936,
+      "url": "https://www.freelancer.com/projects/web-design/Danish-Music-Festival-Website-Redesign",
+      "price": "30–250 USD",
       "tag": "Редизайн",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Business Website With Photo Video Gallery",
-      "date": 1798487818,
-      "url": "https://www.freelancer.com/projects/web-design/Business-Website-With-Photo-Video",
-      "price": "1500–12500 INR",
+      "title": "Have Website Projects You Can't Take On? Let's Partner! -- 3",
+      "date": 1798585800,
+      "url": "https://www.freelancer.com/projects/website-design/Have-Website-Projects-You-Can-40889067",
+      "price": "3000–5000 USD",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Java Website Text Capture Tool",
+      "date": 1798581780,
+      "url": "https://www.freelancer.com/projects/api-integration/Java-Website-Text-Capture-Tool",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1249,12 +1267,30 @@
     },
     {
       "name": "Freelancer",
-      "title": "Watercolor Art Card E-commerce Site",
-      "date": 1798490053,
-      "url": "https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site",
-      "price": "20–50 USD/h",
-      "tag": "Онлайн магазин",
-      "score": 90
+      "title": "Wix Recurring Service Booking Setup - leading to ongoing maintainance of website",
+      "date": 1798562098,
+      "url": "https://www.freelancer.com/projects/wix/Wix-Recurring-Service-Booking-Setup",
+      "price": "20–250 GBP",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Complete Small Business Website Redesign",
+      "date": 1798496466,
+      "url": "https://www.freelancer.com/projects/web-design/Complete-Small-Business-Website-Redesign",
+      "price": "750–1500 USD",
+      "tag": "Редизайн",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Business Website With Photo Video Gallery",
+      "date": 1798487818,
+      "url": "https://www.freelancer.com/projects/web-design/Business-Website-With-Photo-Video",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 85
     },
     {
       "name": "Freelancer",
@@ -1267,21 +1303,12 @@
     },
     {
       "name": "Freelancer",
-      "title": "Restaurant & Lounge Booking Website",
-      "date": 1798478534,
-      "url": "https://www.freelancer.com/projects/web-development/Restaurant-Lounge-Booking-Website",
-      "price": "30–250 EUR",
+      "title": "WordPress/PHP Developer for Site Recovery & Stabilization",
+      "date": 1798577643,
+      "url": "https://www.freelancer.com/projects/wordpress/WordPress-PHP-Developer-for-Site",
+      "price": "2–8 USD/h",
       "tag": "Уебсайт",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
-      "title": "Build an Online Shopping Website",
-      "date": 1798473636,
-      "url": "https://www.freelancer.com/projects/web-development/Build-Online-Shopping-Website",
-      "price": "12500–37500 INR",
-      "tag": "Онлайн магазин",
-      "score": 85
+      "score": 75
     },
     {
       "name": "Freelancer",
@@ -1330,19 +1357,19 @@
     },
     {
       "name": "Freelancer",
-      "title": "Improve Existing Website or App",
-      "date": 1798486414,
-      "url": "https://www.freelancer.com/projects/web-development/Improve-Existing-Website-App",
-      "price": "250–750 USD",
-      "tag": "Уебсайт",
+      "title": "Watercolor Art Card E-commerce Site",
+      "date": 1798490053,
+      "url": "https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site",
+      "price": "20–50 USD/h",
+      "tag": "Онлайн магазин",
       "score": 75
     },
     {
       "name": "Freelancer",
-      "title": "Build Job Description Creator Website",
-      "date": 1798473377,
-      "url": "https://www.freelancer.com/projects/web-development/Build-Job-Description-Creator-Website",
-      "price": "750–1250 INR/h",
+      "title": "Improve Existing Website or App",
+      "date": 1798486414,
+      "url": "https://www.freelancer.com/projects/web-development/Improve-Existing-Website-App",
+      "price": "250–750 USD",
       "tag": "Уебсайт",
       "score": 75
     },
@@ -1384,11 +1411,11 @@
     },
     {
       "name": "Freelancer",
-      "title": "Import Medical MCQs to Site App",
-      "date": 1798472676,
-      "url": "https://www.freelancer.com/projects/web-development/Import-Medical-MCQs-Site-App",
-      "price": "1500–12500 INR",
-      "tag": "Уебсайт",
+      "title": "Move small school uniform shop from BigCommerce to Shopify + simple website pages",
+      "date": 1798587806,
+      "url": "https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop",
+      "price": "250–750 AUD",
+      "tag": "Онлайн магазин",
       "score": 60
     },
     {
