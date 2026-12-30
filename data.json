@@ -1,5 +1,5 @@
 {
-  "time": 1798648143,
+  "time": 1798669600,
   "sources": {
     "Маями": {
       "at": 1798545365,
@@ -1054,7 +1054,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798648143,
+      "at": 1798669600,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1078,6 +1078,15 @@
     "PeoplePerHour": 5
   },
   "items": [
+    {
+      "name": "Freelancer",
+      "title": "React Website Redesign for SEO",
+      "date": 1798650672,
+      "url": "https://www.freelancer.com/projects/ui-design/React-Website-Redesign-for-SEO",
+      "price": "1500–12500 INR",
+      "tag": "Редизайн",
+      "score": 100
+    },
     {
       "name": "Freelancer",
       "title": "Local Business Directory Website",
@@ -1161,21 +1170,30 @@
     },
     {
       "name": "Freelancer",
-      "title": "Dental Clinic Information Website",
-      "date": 1798569195,
-      "url": "https://www.freelancer.com/projects/web-design/Dental-Clinic-Information-Website",
-      "price": "1500–12500 INR",
+      "title": "AI Analytics Website Development",
+      "date": 1798659159,
+      "url": "https://www.freelancer.com/projects/web-development/Analytics-Website-Development",
+      "price": "2–8 USD/h",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Simple Gemstone Business Website",
-      "date": 1798566906,
-      "url": "https://www.freelancer.com/projects/web-design/Simple-Gemstone-Business-Website",
-      "price": "2–8 USD/h",
+      "title": "Website Developer Needed for Website Development",
+      "date": 1798652040,
+      "url": "https://www.freelancer.com/projects/web-development/Website-Developer-Needed-for-Website",
+      "price": "12500–37500 INR",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build High-Converting Agency Website",
+      "date": 1798649707,
+      "url": "https://www.freelancer.com/projects/web-design/Build-High-Converting-Agency-Website",
+      "price": "30–250 USD",
+      "tag": "Уебсайт",
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1206,29 +1224,11 @@
     },
     {
       "name": "Freelancer",
-      "title": "UK Retail Ecommerce Website Setup",
-      "date": 1798641463,
-      "url": "https://www.freelancer.com/projects/website-development/Retail-Ecommerce-Website-Setup",
-      "price": "20–250 GBP",
-      "tag": "Онлайн магазин",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
       "title": "Build Physical Products Ecommerce Store",
       "date": 1798640671,
       "url": "https://www.freelancer.com/projects/web-development/Build-Physical-Products-Ecommerce-Store",
       "price": "600–1500 INR",
       "tag": "Онлайн магазин",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Elementor Website Modernization",
-      "date": 1798640627,
-      "url": "https://www.freelancer.com/projects/elementor/Elementor-Website-Modernization",
-      "price": "250–750 GBP",
-      "tag": "Уебсайт",
       "score": 90
     },
     {
@@ -1296,28 +1296,37 @@
     },
     {
       "name": "Freelancer",
-      "title": "Java Website Text Capture Tool",
-      "date": 1798581780,
-      "url": "https://www.freelancer.com/projects/api-integration/Java-Website-Text-Capture-Tool",
-      "price": "250–750 USD",
+      "title": "Business Website for Services Showcase",
+      "date": 1798662126,
+      "url": "https://www.freelancer.com/projects/web-design/Business-Website-for-Services-Showcase",
+      "price": "12500–37500 INR",
       "tag": "Уебсайт",
-      "score": 90
+      "score": 85
     },
     {
       "name": "Freelancer",
-      "title": "Multi-Industry Job Listing Website",
-      "date": 1798569847,
-      "url": "https://www.freelancer.com/projects/web-development/Multi-Industry-Job-Listing-Website",
-      "price": "250–750 USD",
+      "title": "Modern WordPress Elementor Business Website",
+      "date": 1798653183,
+      "url": "https://www.freelancer.com/projects/elementor/Modern-WordPress-Elementor-Business",
+      "price": "2–8 USD/h",
       "tag": "Уебсайт",
-      "score": 90
+      "score": 85
     },
     {
       "name": "Freelancer",
-      "title": "Wix Recurring Service Booking Setup - leading to ongoing maintainance of website",
-      "date": 1798562098,
-      "url": "https://www.freelancer.com/projects/wix/Wix-Recurring-Service-Booking-Setup",
-      "price": "20–250 GBP",
+      "title": "Dental Clinic Information Website",
+      "date": 1798569195,
+      "url": "https://www.freelancer.com/projects/web-design/Dental-Clinic-Information-Website",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Simple Gemstone Business Website",
+      "date": 1798566906,
+      "url": "https://www.freelancer.com/projects/web-design/Simple-Gemstone-Business-Website",
+      "price": "2–8 USD/h",
       "tag": "Уебсайт",
       "score": 85
     },
@@ -1329,6 +1338,15 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 80
+    },
+    {
+      "name": "Freelancer",
+      "title": "Modern WordPress Corporate Website Redesign",
+      "date": 1798653440,
+      "url": "https://www.freelancer.com/projects/web-design/Modern-WordPress-Corporate-Website",
+      "price": "2–8 USD/h",
+      "tag": "Редизайн",
+      "score": 75
     },
     {
       "name": "Freelancer",
@@ -1350,27 +1368,9 @@
     },
     {
       "name": "Freelancer",
-      "title": "Enhance WordPress Educational Resource Website",
-      "date": 1798604372,
-      "url": "https://www.freelancer.com/projects/seo/Enhance-WordPress-Educational-Resource",
-      "price": "750–1500 USD",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "WordPress/PHP Developer for Site Recovery & Stabilization",
-      "date": 1798577643,
-      "url": "https://www.freelancer.com/projects/wordpress/WordPress-PHP-Developer-for-Site",
-      "price": "2–8 USD/h",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Investor Website for Space Recycling",
-      "date": 1798561162,
-      "url": "https://www.freelancer.com/projects/web-development/Investor-Website-for-Space-Recycling",
+      "title": "Multi-Industry Job Listing Website",
+      "date": 1798569847,
+      "url": "https://www.freelancer.com/projects/web-development/Multi-Industry-Job-Listing-Website",
       "price": "250–750 USD",
       "tag": "Уебсайт",
       "score": 75
@@ -1394,6 +1394,15 @@
       "score": 60
     },
     {
+      "name": "Freelancer",
+      "title": "WordPress/PHP Developer for Site Recovery & Stabilization",
+      "date": 1798577643,
+      "url": "https://www.freelancer.com/projects/wordpress/WordPress-PHP-Developer-for-Site",
+      "price": "2–8 USD/h",
+      "tag": "Уебсайт",
+      "score": 60
+    },
+    {
       "name": "PeoplePerHour",
       "title": "create a wordpress website",
       "date": 1798526008,
@@ -1401,15 +1410,6 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 60
-    },
-    {
-      "name": "Freelancer",
-      "title": "WordPress + WooCommerce + WPRently Party Rental Site — No Booqable",
-      "date": 1798560331,
-      "url": "https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site",
-      "price": "250–750 USD",
-      "tag": "Онлайн магазин",
-      "score": 55
     },
     {
       "name": "PeoplePerHour",
