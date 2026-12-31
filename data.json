@@ -1,5 +1,5 @@
 {
-  "time": 1798686113,
+  "time": 1798713529,
   "sources": {
     "Маями": {
       "at": 1798545365,
@@ -662,7 +662,7 @@
       "failed": true
     },
     "Чикаго": {
-      "at": 1798686113,
+      "at": 1798713529,
       "items": [
         {
           "title": "Mother Day Cleaning Llc",
@@ -728,15 +728,6 @@
           "url": "https://www.google.com/maps/search/?api=1&query=The%20Heritage%20Brand%20LLC%20Chicago%2060607"
         },
         {
-          "title": "Del Sur Bakery",
-          "tag": "Заведение",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1797984000,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113739",
-          "url": "https://www.google.com/maps/search/?api=1&query=DEL%20SUR%20BAKERY%20Chicago%2060625"
-        },
-        {
           "title": "Insane Cutz & Styles",
           "tag": "Салон за красота",
           "city": "Чикаго, САЩ",
@@ -764,13 +755,13 @@
           "url": "https://www.google.com/maps/search/?api=1&query=ARCH%20AMENITIES%20GROUP%20Chicago%2060601"
         },
         {
-          "title": "Buffalo Wild Wings Go",
+          "title": "Del Sur Bakery",
           "tag": "Заведение",
           "city": "Чикаго, САЩ",
           "kind": "permit",
-          "date": 1797897600,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113675",
-          "url": "https://www.google.com/maps/search/?api=1&query=BUFFALO%20WILD%20WINGS%20GO%20Chicago%2060638"
+          "date": 1797984000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113739",
+          "url": "https://www.google.com/maps/search/?api=1&query=DEL%20SUR%20BAKERY%20Chicago%2060625"
         },
         {
           "title": "Yellowblu Beauty House",
@@ -780,6 +771,15 @@
           "date": 1797897600,
           "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118729",
           "url": "https://www.google.com/maps/search/?api=1&query=YELLOWBLU%20BEAUTY%20HOUSE%20Chicago%2060657"
+        },
+        {
+          "title": "Buffalo Wild Wings Go",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797897600,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113675",
+          "url": "https://www.google.com/maps/search/?api=1&query=BUFFALO%20WILD%20WINGS%20GO%20Chicago%2060638"
         },
         {
           "title": "Galapagos Family Hair Cut",
@@ -926,15 +926,6 @@
           "url": "https://www.google.com/maps/search/?api=1&query=The%20Uncommon%20Studio%20LLC%20Chicago%2060625"
         },
         {
-          "title": "Apex Complete Auto Care",
-          "tag": "Автосервиз",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1797292800,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3114074",
-          "url": "https://www.google.com/maps/search/?api=1&query=Apex%20Complete%20Auto%20Care%20Chicago%2060634"
-        },
-        {
           "title": "Afro Hair Braiding By Marie Llc",
           "tag": "Салон за красота",
           "city": "Чикаго, САЩ",
@@ -944,6 +935,15 @@
           "url": "https://www.google.com/maps/search/?api=1&query=AFRO%20HAIR%20BRAIDING%20BY%20MARIE%20LLC%20Chicago%2060645"
         },
         {
+          "title": "Apex Complete Auto Care",
+          "tag": "Автосервиз",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797292800,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3114074",
+          "url": "https://www.google.com/maps/search/?api=1&query=Apex%20Complete%20Auto%20Care%20Chicago%2060634"
+        },
+        {
           "title": "Mr Pollo - Lawrence",
           "tag": "Заведение",
           "city": "Чикаго, САЩ",
@@ -951,6 +951,24 @@
           "date": 1797292800,
           "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113513",
           "url": "https://www.google.com/maps/search/?api=1&query=MR%20POLLO%20-%20LAWRENCE%20Chicago%2060630"
+        },
+        {
+          "title": "The Original Nyc Halal Eats Two",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797206400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3086183",
+          "url": "https://www.google.com/maps/search/?api=1&query=THE%20ORIGINAL%20NYC%20HALAL%20EATS%20TWO%20Chicago%2060608"
+        },
+        {
+          "title": "Silver Nail Studio",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797206400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3114082",
+          "url": "https://www.google.com/maps/search/?api=1&query=SILVER%20NAIL%20STUDIO%20Chicago%2060652"
         },
         {
           "title": "Qamaria Yemeni Coffee",
@@ -998,24 +1016,6 @@
           "url": "https://www.google.com/maps/search/?api=1&query=One%20Hair%20Salon%20And%20Head%20Spa%20Inc.%20Chicago%2060616"
         },
         {
-          "title": "The Original Nyc Halal Eats Two",
-          "tag": "Заведение",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1797206400,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3086183",
-          "url": "https://www.google.com/maps/search/?api=1&query=THE%20ORIGINAL%20NYC%20HALAL%20EATS%20TWO%20Chicago%2060608"
-        },
-        {
-          "title": "Silver Nail Studio",
-          "tag": "Салон за красота",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1797206400,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3114082",
-          "url": "https://www.google.com/maps/search/?api=1&query=SILVER%20NAIL%20STUDIO%20Chicago%2060652"
-        },
-        {
           "title": "Luxury Sweet Bakery",
           "tag": "Заведение",
           "city": "Чикаго, САЩ",
@@ -1054,7 +1054,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798686113,
+      "at": 1798713529,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1074,16 +1074,34 @@
     }
   },
   "feeds": {
-    "Freelancer": 34,
-    "PeoplePerHour": 5
+    "Freelancer": 32,
+    "PeoplePerHour": 4
   },
   "items": [
     {
       "name": "Freelancer",
-      "title": "Conversion-Focused Website Blog Posts",
-      "date": 1798682917,
-      "url": "https://www.freelancer.com/projects/blog-writing/Conversion-Focused-Website-Blog-Posts",
+      "title": "Find a Buyer for My Website",
+      "date": 1798707881,
+      "url": "https://www.freelancer.com/projects/business-development/Find-Buyer-for-Website",
       "price": "10–30 USD",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Business Website for Enquiries",
+      "date": 1798698712,
+      "url": "https://www.freelancer.com/projects/web-design/Business-Website-for-Enquiries",
+      "price": "15–25 USD/h",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build a Professional Business Website",
+      "date": 1798690387,
+      "url": "https://www.freelancer.com/projects/web-design/Build-Professional-Business-Website-40890755",
+      "price": "12500–37500 INR",
       "tag": "Уебсайт",
       "score": 100
     },
@@ -1116,63 +1134,54 @@
     },
     {
       "name": "Freelancer",
-      "title": "Solar Consultation Booking Website",
-      "date": 1798625549,
-      "url": "https://www.freelancer.com/projects/web-development/Solar-Consultation-Booking-Website",
+      "title": "Learner Homework and Website Builder App",
+      "date": 1798710039,
+      "url": "https://www.freelancer.com/projects/app-development/Learner-Homework-Website-Builder-App",
+      "price": "5–20 USD/h",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Pastel Printable Activities Ecommerce Site",
+      "date": 1798709301,
+      "url": "https://www.freelancer.com/projects/css/Pastel-Printable-Activities-Ecommerce",
+      "price": "150000–250000 INR",
+      "tag": "Онлайн магазин",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "SEO, AEO, GEO & SXO Expert Needed to Optimise Redesigned B2B Technology Website",
+      "date": 1798704310,
+      "url": "https://www.freelancer.com/projects/content-strategy/SEO-AEO-GEO-SXO-Expert",
+      "price": "37500–75000 INR",
+      "tag": "Редизайн",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "FMCG E-Commerce Website Development",
+      "date": 1798691750,
+      "url": "https://www.freelancer.com/projects/web-development/FMCG-Commerce-Website-Development-40890779",
       "price": "1500–12500 INR",
-      "tag": "Уебсайт",
-      "score": 100
+      "tag": "Онлайн магазин",
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Interactive 3D Luxury Hotel Website",
-      "date": 1798622506,
-      "url": "https://www.freelancer.com/projects/3d-design/Interactive-Luxury-Hotel-Website",
-      "price": "12500–37500 INR",
+      "title": "Dog Grooming Website Development",
+      "date": 1798690275,
+      "url": "https://www.freelancer.com/projects/web-development/Dog-Grooming-Website-Development",
+      "price": "250–750 USD",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Local Business Website and SEO",
-      "date": 1798621373,
-      "url": "https://www.freelancer.com/projects/web-design/Local-Business-Website-SEO",
-      "price": "12500–37500 INR",
-      "tag": "Уебсайт",
-      "score": 100
-    },
-    {
-      "name": "Freelancer",
-      "title": "UI/UX Design for a Local Salon Appointment Booking Website",
-      "date": 1798614729,
-      "url": "https://www.freelancer.com/projects/ui-design/Design-for-Local-Salon-Appointment",
-      "price": "100–150 USD",
-      "tag": "Уебсайт",
-      "score": 100
-    },
-    {
-      "name": "Freelancer",
-      "title": "Launch Website and Social Media Presence",
-      "date": 1798604506,
-      "url": "https://www.freelancer.com/projects/web-development/Launch-Website-Social-Media-Presence",
-      "price": "750–1500 USD",
-      "tag": "Уебсайт",
-      "score": 100
-    },
-    {
-      "name": "Freelancer",
-      "title": "Business Info Website Development",
-      "date": 1798601997,
-      "url": "https://www.freelancer.com/projects/web-development/Business-Info-Website-Development-40889234",
-      "price": "12500–37500 INR",
-      "tag": "Уебсайт",
-      "score": 100
-    },
-    {
-      "name": "Freelancer",
-      "title": "Connect Apps to Website Backend",
-      "date": 1798683839,
-      "url": "https://www.freelancer.com/projects/api-developmet/Connect-Apps-Website-Backend",
+      "title": "Design a Standout Travel eSIM Homepage",
+      "date": 1798687114,
+      "url": "https://www.freelancer.com/projects/user-experience-design/Design-Standout-Travel-eSIM-Homepage",
       "price": "250–750 USD",
       "tag": "Уебсайт",
       "score": 90
@@ -1287,39 +1296,12 @@
     },
     {
       "name": "Freelancer",
-      "title": "Pastel-Themed Kids Ecommerce Website",
-      "date": 1798626263,
-      "url": "https://www.freelancer.com/projects/web-development/Pastel-Themed-Kids-Ecommerce-Website",
-      "price": "1500–12500 INR",
-      "tag": "Онлайн магазин",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Build Ecommerce Store for Physical Products (Chips(fruits/vegetables) and Vinegar) -- 2",
-      "date": 1798612200,
-      "url": "https://www.freelancer.com/projects/web-development/Build-Ecommerce-Store-for-Physical",
-      "price": "1500–12500 INR",
-      "tag": "Онлайн магазин",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Furniture Showcase Website with AI",
-      "date": 1798609502,
-      "url": "https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with",
-      "price": "1500–3000 AUD",
+      "title": "German Electronics Website Localization Consultant",
+      "date": 1798697193,
+      "url": "https://www.freelancer.com/projects/technical-translation/German-Electronics-Website-Localization",
+      "price": "250–750 USD",
       "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Secure CMS Website for Muslim Educators",
-      "date": 1798600705,
-      "url": "https://www.freelancer.com/projects/website-design/Secure-CMS-Website-for-Muslim",
-      "price": "250–750 GBP",
-      "tag": "Уебсайт",
-      "score": 90
+      "score": 85
     },
     {
       "name": "Freelancer",
@@ -1332,21 +1314,30 @@
     },
     {
       "name": "Freelancer",
-      "title": "Modern WordPress Elementor Business Website",
-      "date": 1798653183,
-      "url": "https://www.freelancer.com/projects/elementor/Modern-WordPress-Elementor-Business",
-      "price": "2–8 USD/h",
+      "title": "Weekly Custom Website Updates",
+      "date": 1798708508,
+      "url": "https://www.freelancer.com/projects/web-development/Weekly-Custom-Website-Updates",
+      "price": "600–1500 INR",
       "tag": "Уебсайт",
-      "score": 85
+      "score": 75
     },
     {
-      "name": "PeoplePerHour",
-      "title": "Website help",
-      "date": 1798614603,
-      "url": "https://www.peopleperhour.com/freelance-jobs/website-help-4536042",
-      "price": "",
-      "tag": "Уебсайт",
-      "score": 80
+      "name": "Freelancer",
+      "title": "Frontend Redesign for Project2Job Website (Public Site, Student Dashboard, Admin Panel)",
+      "date": 1798704958,
+      "url": "https://www.freelancer.com/projects/frontend-development/Frontend-for-Business-Website",
+      "price": "10–30 USD",
+      "tag": "Редизайн",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "On-Site Shopify UI/UX Developer Mumbai",
+      "date": 1798702813,
+      "url": "https://www.freelancer.com/projects/ui-design/Site-Shopify-Developer-Mumbai",
+      "price": "1500–12500 INR",
+      "tag": "Онлайн магазин",
+      "score": 75
     },
     {
       "name": "Freelancer",
@@ -1355,15 +1346,6 @@
       "url": "https://www.freelancer.com/projects/web-development/Website-Penjualan-Online",
       "price": "250–750 USD",
       "tag": "Уебсайт",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Modern WordPress Corporate Website Redesign",
-      "date": 1798653440,
-      "url": "https://www.freelancer.com/projects/web-design/Modern-WordPress-Corporate-Website",
-      "price": "2–8 USD/h",
-      "tag": "Редизайн",
       "score": 75
     },
     {
@@ -1395,6 +1377,15 @@
     },
     {
       "name": "PeoplePerHour",
+      "title": "Website help",
+      "date": 1798614603,
+      "url": "https://www.peopleperhour.com/freelance-jobs/website-help-4536042",
+      "price": "",
+      "tag": "Уебсайт",
+      "score": 65
+    },
+    {
+      "name": "PeoplePerHour",
       "title": "create a wordpress website",
       "date": 1798526008,
       "url": "https://www.peopleperhour.com/freelance-jobs/create-a-wordpress-website-4536012",
@@ -1410,24 +1401,6 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 50
-    },
-    {
-      "name": "PeoplePerHour",
-      "title": "Full-Stack E-commerce Website Development",
-      "date": 1798176108,
-      "url": "https://www.peopleperhour.com/freelance-jobs/full-stack-e-commerce-website-development-4535828",
-      "price": "",
-      "tag": "Онлайн магазин",
-      "score": 50
-    },
-    {
-      "name": "Freelancer",
-      "title": "Move small school uniform shop from BigCommerce to Shopify + simple website pages",
-      "date": 1798596743,
-      "url": "https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop",
-      "price": "250–750 AUD",
-      "tag": "Онлайн магазин",
-      "score": 45
     }
   ]
 }
