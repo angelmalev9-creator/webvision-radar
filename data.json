@@ -1,5 +1,5 @@
 {
-  "time": 1798740515,
+  "time": 1798759729,
   "sources": {
     "Маями": {
       "at": 1798740515,
@@ -1034,7 +1034,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798740515,
+      "at": 1798759729,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1054,10 +1054,19 @@
     }
   },
   "feeds": {
-    "Freelancer": 35,
+    "Freelancer": 36,
     "PeoplePerHour": 4
   },
   "items": [
+    {
+      "name": "Freelancer",
+      "title": "Website Launch Press Release Writing",
+      "date": 1798758289,
+      "url": "https://www.freelancer.com/projects/public-relations/Website-Launch-Press-Release-Writing",
+      "price": "30–250 USD",
+      "tag": "Уебсайт",
+      "score": 100
+    },
     {
       "name": "Freelancer",
       "title": "Modern Responsive React Business Website",
@@ -1111,6 +1120,24 @@
       "price": "250–750 USD",
       "tag": "Уебсайт",
       "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Lighting E-Commerce Website Development",
+      "date": 1798747843,
+      "url": "https://www.freelancer.com/projects/web-development/Lighting-Commerce-Website-Development",
+      "price": "10000–20000 USD",
+      "tag": "Онлайн магазин",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build Lighting Supplies Ecommerce Store",
+      "date": 1798741984,
+      "url": "https://www.freelancer.com/projects/web-development/Build-Lighting-Supplies-Ecommerce-Store",
+      "price": "5000–10000 USD",
+      "tag": "Онлайн магазин",
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1213,37 +1240,10 @@
     },
     {
       "name": "Freelancer",
-      "title": "One-Page Site With AI Chatbot",
-      "date": 1798681396,
-      "url": "https://www.freelancer.com/projects/ai-chatbot/One-Page-Site-With-Chatbot",
-      "price": "10–30 AUD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
       "title": "Website Color Scheme Integration",
       "date": 1798673501,
       "url": "https://www.freelancer.com/projects/web-design/Website-Color-Scheme-Integration",
       "price": "750–1500 USD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Professional Web Design & Development – 3 New Pages for NEXPEED",
-      "date": 1798670320,
-      "url": "https://www.freelancer.com/projects/web-design/Professional-Web-Design-Development-New",
-      "price": "10–30 USD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "AI Analytics Website Development",
-      "date": 1798659159,
-      "url": "https://www.freelancer.com/projects/web-development/Analytics-Website-Development",
-      "price": "2–8 USD/h",
       "tag": "Уебсайт",
       "score": 90
     },
@@ -1258,15 +1258,6 @@
     },
     {
       "name": "Freelancer",
-      "title": "Business Website for Services Showcase",
-      "date": 1798662126,
-      "url": "https://www.freelancer.com/projects/web-design/Business-Website-for-Services-Showcase",
-      "price": "12500–37500 INR",
-      "tag": "Уебсайт",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
       "title": "React Website Redesign for SEO",
       "date": 1798650672,
       "url": "https://www.freelancer.com/projects/ui-design/React-Website-Redesign-for-SEO",
@@ -1276,12 +1267,21 @@
     },
     {
       "name": "Freelancer",
-      "title": "Local Business Directory Website",
-      "date": 1798637253,
-      "url": "https://www.freelancer.com/projects/web-development/Local-Business-Directory-Website",
-      "price": "600–1500 INR",
+      "title": "Website Profil Bisnis Profesional",
+      "date": 1798745974,
+      "url": "https://www.freelancer.com/projects/web-design/Website-Profil-Bisnis-Profesional",
+      "price": "15–25 USD/h",
       "tag": "Уебсайт",
-      "score": 85
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Refresh Website Branding and Graphics",
+      "date": 1798743393,
+      "url": "https://www.freelancer.com/projects/adobe-illustrator/Refresh-Website-Branding-Graphics",
+      "price": "15–25 USD/h",
+      "tag": "Редизайн",
+      "score": 75
     },
     {
       "name": "Freelancer",
@@ -1321,6 +1321,24 @@
     },
     {
       "name": "Freelancer",
+      "title": "Professional Web Design & Development – 3 New Pages for NEXPEED",
+      "date": 1798670320,
+      "url": "https://www.freelancer.com/projects/web-design/Professional-Web-Design-Development-New",
+      "price": "10–30 USD",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "AI Analytics Website Development",
+      "date": 1798659159,
+      "url": "https://www.freelancer.com/projects/web-development/Analytics-Website-Development",
+      "price": "2–8 USD/h",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
       "title": "Build High-Converting Agency Website",
       "date": 1798649707,
       "url": "https://www.freelancer.com/projects/web-design/Build-High-Converting-Agency-Website",
@@ -1347,24 +1365,6 @@
       "score": 75
     },
     {
-      "name": "Freelancer",
-      "title": "Build Physical Products Ecommerce Store",
-      "date": 1798640671,
-      "url": "https://www.freelancer.com/projects/web-development/Build-Physical-Products-Ecommerce-Store",
-      "price": "600–1500 INR",
-      "tag": "Онлайн магазин",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Redesign Robotics AI Website for Leads",
-      "date": 1798638939,
-      "url": "https://www.freelancer.com/projects/web-design/Redesign-Robotics-Website-for-Leads",
-      "price": "250–750 USD",
-      "tag": "Редизайн",
-      "score": 75
-    },
-    {
       "name": "PeoplePerHour",
       "title": "Web design",
       "date": 1798520813,
@@ -1372,6 +1372,15 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Business Website for Services Showcase",
+      "date": 1798662126,
+      "url": "https://www.freelancer.com/projects/web-design/Business-Website-for-Services-Showcase",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 70
     },
     {
       "name": "PeoplePerHour",
