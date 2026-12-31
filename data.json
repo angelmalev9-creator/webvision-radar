@@ -1,5 +1,5 @@
 {
-  "time": 1798669600,
+  "time": 1798686113,
   "sources": {
     "Маями": {
       "at": 1798545365,
@@ -662,7 +662,7 @@
       "failed": true
     },
     "Чикаго": {
-      "at": 1798648143,
+      "at": 1798686113,
       "items": [
         {
           "title": "Mother Day Cleaning Llc",
@@ -1054,7 +1054,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798669600,
+      "at": 1798686113,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1078,6 +1078,24 @@
     "PeoplePerHour": 5
   },
   "items": [
+    {
+      "name": "Freelancer",
+      "title": "Conversion-Focused Website Blog Posts",
+      "date": 1798682917,
+      "url": "https://www.freelancer.com/projects/blog-writing/Conversion-Focused-Website-Blog-Posts",
+      "price": "10–30 USD",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Business Website With Contact Page",
+      "date": 1798674995,
+      "url": "https://www.freelancer.com/projects/web-design/Business-Website-With-Contact-Page",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 100
+    },
     {
       "name": "Freelancer",
       "title": "React Website Redesign for SEO",
@@ -1152,21 +1170,39 @@
     },
     {
       "name": "Freelancer",
-      "title": "Simple Engineering Services Website",
-      "date": 1798590941,
-      "url": "https://www.freelancer.com/projects/web-design/Simple-Engineering-Services-Website",
-      "price": "2–8 CAD/h",
+      "title": "Connect Apps to Website Backend",
+      "date": 1798683839,
+      "url": "https://www.freelancer.com/projects/api-developmet/Connect-Apps-Website-Backend",
+      "price": "250–750 USD",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Dental Clinic Information Website",
-      "date": 1798584122,
-      "url": "https://www.freelancer.com/projects/php/Dental-Clinic-Information-Website",
-      "price": "15–25 USD/h",
+      "title": "One-Page Site With AI Chatbot",
+      "date": 1798681396,
+      "url": "https://www.freelancer.com/projects/ai-chatbot/One-Page-Site-With-Chatbot",
+      "price": "10–30 AUD",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Website Color Scheme Integration",
+      "date": 1798673501,
+      "url": "https://www.freelancer.com/projects/web-design/Website-Color-Scheme-Integration",
+      "price": "750–1500 USD",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Professional Web Design & Development – 3 New Pages for NEXPEED",
+      "date": 1798670320,
+      "url": "https://www.freelancer.com/projects/web-design/Professional-Web-Design-Development-New",
+      "price": "10–30 USD",
+      "tag": "Уебсайт",
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1287,15 +1323,6 @@
     },
     {
       "name": "Freelancer",
-      "title": "Danish Music Festival Website Redesign",
-      "date": 1798586936,
-      "url": "https://www.freelancer.com/projects/web-design/Danish-Music-Festival-Website-Redesign",
-      "price": "30–250 USD",
-      "tag": "Редизайн",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
       "title": "Business Website for Services Showcase",
       "date": 1798662126,
       "url": "https://www.freelancer.com/projects/web-design/Business-Website-for-Services-Showcase",
@@ -1313,24 +1340,6 @@
       "score": 85
     },
     {
-      "name": "Freelancer",
-      "title": "Dental Clinic Information Website",
-      "date": 1798569195,
-      "url": "https://www.freelancer.com/projects/web-design/Dental-Clinic-Information-Website",
-      "price": "1500–12500 INR",
-      "tag": "Уебсайт",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
-      "title": "Simple Gemstone Business Website",
-      "date": 1798566906,
-      "url": "https://www.freelancer.com/projects/web-design/Simple-Gemstone-Business-Website",
-      "price": "2–8 USD/h",
-      "tag": "Уебсайт",
-      "score": 85
-    },
-    {
       "name": "PeoplePerHour",
       "title": "Website help",
       "date": 1798614603,
@@ -1338,6 +1347,15 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 80
+    },
+    {
+      "name": "Freelancer",
+      "title": "Website Penjualan Online",
+      "date": 1798681603,
+      "url": "https://www.freelancer.com/projects/web-development/Website-Penjualan-Online",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 75
     },
     {
       "name": "Freelancer",
@@ -1367,15 +1385,6 @@
       "score": 75
     },
     {
-      "name": "Freelancer",
-      "title": "Multi-Industry Job Listing Website",
-      "date": 1798569847,
-      "url": "https://www.freelancer.com/projects/web-development/Multi-Industry-Job-Listing-Website",
-      "price": "250–750 USD",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
       "name": "PeoplePerHour",
       "title": "Web design",
       "date": 1798520813,
@@ -1383,24 +1392,6 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Move small school uniform shop from BigCommerce to Shopify + simple website pages",
-      "date": 1798596743,
-      "url": "https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop",
-      "price": "250–750 AUD",
-      "tag": "Онлайн магазин",
-      "score": 60
-    },
-    {
-      "name": "Freelancer",
-      "title": "WordPress/PHP Developer for Site Recovery & Stabilization",
-      "date": 1798577643,
-      "url": "https://www.freelancer.com/projects/wordpress/WordPress-PHP-Developer-for-Site",
-      "price": "2–8 USD/h",
-      "tag": "Уебсайт",
-      "score": 60
     },
     {
       "name": "PeoplePerHour",
@@ -1428,6 +1419,15 @@
       "price": "",
       "tag": "Онлайн магазин",
       "score": 50
+    },
+    {
+      "name": "Freelancer",
+      "title": "Move small school uniform shop from BigCommerce to Shopify + simple website pages",
+      "date": 1798596743,
+      "url": "https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop",
+      "price": "250–750 AUD",
+      "tag": "Онлайн магазин",
+      "score": 45
     }
   ]
 }
