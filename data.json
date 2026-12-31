@@ -1,8 +1,8 @@
 {
-  "time": 1798713529,
+  "time": 1798740515,
   "sources": {
     "Маями": {
-      "at": 1798545365,
+      "at": 1798740515,
       "items": [
         {
           "title": "Mary's Cafeteria",
@@ -11,7 +11,7 @@
           "url": "https://www.instagram.com/maryscafemiami/",
           "source": "https://www.openstreetmap.org/node/2623048423",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Materia Collection",
@@ -20,7 +20,7 @@
           "url": "https://www.instagram.com/materiacollection/",
           "source": "https://www.openstreetmap.org/node/6027889880",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "BobaBurger",
@@ -29,7 +29,7 @@
           "url": "https://www.instagram.com/bobaburger_mia/",
           "source": "https://www.openstreetmap.org/node/6027891727",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Southwest Smothie Bar",
@@ -38,7 +38,7 @@
           "url": "https://www.instagram.com/swsmoothiebar/",
           "source": "https://www.openstreetmap.org/node/12249387901",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "South Florida Face and Body",
@@ -47,7 +47,7 @@
           "url": "https://www.instagram.com/soflofaceandbody/",
           "source": "https://www.openstreetmap.org/node/12620780170",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Harbor Café",
@@ -56,7 +56,7 @@
           "url": "https://www.instagram.com/bayharbor.cafe/",
           "source": "https://www.openstreetmap.org/node/12943723297",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "WOW Brows Miami",
@@ -65,7 +65,7 @@
           "url": "https://www.instagram.com/wowbrowsmiami/",
           "source": "https://www.openstreetmap.org/node/12943771601",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Vizavi Beauty",
@@ -74,7 +74,7 @@
           "url": "https://www.instagram.com/vizavi.beauty/",
           "source": "https://www.openstreetmap.org/node/13293529096",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Juice Fountain",
@@ -83,7 +83,7 @@
           "url": "https://www.instagram.com/juicefountain305/",
           "source": "https://www.openstreetmap.org/node/13472554060",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Yaye Africa Group",
@@ -92,7 +92,7 @@
           "url": "https://www.instagram.com/yayeafrica/",
           "source": "https://www.openstreetmap.org/node/13563235499",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Bite Sandwich",
@@ -101,7 +101,7 @@
           "url": "https://www.instagram.com/bite.sandwich/",
           "source": "https://www.openstreetmap.org/node/13604478201",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Portobello Ristorante",
@@ -110,7 +110,7 @@
           "url": "https://www.instagram.com/portobellomiami/",
           "source": "https://www.openstreetmap.org/node/13638460781",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Cesar Barbershop",
@@ -119,7 +119,7 @@
           "url": "https://www.instagram.com/cesar_barbershop00/",
           "source": "https://www.openstreetmap.org/node/13690071791",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Juice Fountain 305",
@@ -128,7 +128,7 @@
           "url": "https://www.instagram.com/juicefountain305/",
           "source": "https://www.openstreetmap.org/node/13915805270",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "El Shaddai Latin Grill",
@@ -137,7 +137,7 @@
           "url": "https://www.instagram.com/elshaddailatingrill/",
           "source": "https://www.openstreetmap.org/node/14106540379",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "BAM BURGER (KENDALL)",
@@ -146,13 +146,12 @@
           "url": "https://www.instagram.com/bam_burger_miami/",
           "source": "https://www.openstreetmap.org/node/14310876218",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         }
-      ],
-      "failed": true
+      ]
     },
     "Лондон": {
-      "at": 1798545365,
+      "at": 1798740515,
       "items": [
         {
           "title": "Prince of Wales",
@@ -161,7 +160,7 @@
           "url": "https://www.instagram.com/prince.of.wales.se1/",
           "source": "https://www.openstreetmap.org/node/264790279",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "The Macbeth",
@@ -170,7 +169,7 @@
           "url": "https://www.instagram.com/themacbethhoxton/",
           "source": "https://www.openstreetmap.org/node/288170087",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "High Ground",
@@ -179,7 +178,7 @@
           "url": "https://www.instagram.com/highgroundn1/",
           "source": "https://www.openstreetmap.org/node/348310319",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Old Tigers Head",
@@ -188,7 +187,7 @@
           "url": "https://www.instagram.com/theoldtigersheadblackheath/",
           "source": "https://www.openstreetmap.org/node/449207412",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Sista Barista",
@@ -197,7 +196,7 @@
           "url": "https://www.instagram.com/sistabaristacafe/",
           "source": "https://www.openstreetmap.org/node/581057258",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Lily's Nail Spa",
@@ -206,7 +205,7 @@
           "url": "https://www.instagram.com/lily.nails.spa.oldstreet/",
           "source": "https://www.openstreetmap.org/node/2019120101",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Stone Bros Cafe",
@@ -215,7 +214,7 @@
           "url": "https://www.instagram.com/stonebroscafe/",
           "source": "https://www.openstreetmap.org/node/2611269665",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "The Duke",
@@ -224,7 +223,7 @@
           "url": "https://www.instagram.com/the.duke.deptford/",
           "source": "https://www.openstreetmap.org/node/3371176988",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Broccoli",
@@ -233,7 +232,7 @@
           "url": "https://www.instagram.com/broccolicafe/",
           "source": "https://www.openstreetmap.org/node/3547373372",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Lime",
@@ -242,7 +241,7 @@
           "url": "https://www.instagram.com/limebarrestaurant/",
           "source": "https://www.openstreetmap.org/node/3745103747",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Aladdin's Cave",
@@ -251,7 +250,7 @@
           "url": "https://www.instagram.com/aladdinscave_lewisham/",
           "source": "https://www.openstreetmap.org/node/4006326551",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "The Milk Tree",
@@ -260,7 +259,7 @@
           "url": "https://www.instagram.com/themilktree.london/",
           "source": "https://www.openstreetmap.org/node/4042751192",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Shugetsu",
@@ -269,7 +268,7 @@
           "url": "https://www.instagram.com/shugetsu_london/",
           "source": "https://www.openstreetmap.org/node/4257914191",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Low Line Louie",
@@ -278,7 +277,7 @@
           "url": "https://www.instagram.com/low_line_louie/",
           "source": "https://www.openstreetmap.org/node/4775013257",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Magic Falafel",
@@ -287,7 +286,7 @@
           "url": "https://www.instagram.com/magic_falafel/",
           "source": "https://www.openstreetmap.org/node/5312201223",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Eastern Bloc",
@@ -296,7 +295,7 @@
           "url": "https://www.instagram.com/easternblocfood/",
           "source": "https://www.openstreetmap.org/node/5333396121",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Tamping Grounds",
@@ -305,7 +304,7 @@
           "url": "https://www.instagram.com/tampinggrounds/",
           "source": "https://www.openstreetmap.org/node/5717825255",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Le Regret",
@@ -314,7 +313,7 @@
           "url": "https://www.instagram.com/leregret_bar/",
           "source": "https://www.openstreetmap.org/node/5823918891",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Nandine",
@@ -323,7 +322,7 @@
           "url": "https://www.instagram.com/nandineuk/",
           "source": "https://www.openstreetmap.org/node/5831004055",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Cup.PhoBun",
@@ -332,7 +331,7 @@
           "url": "https://www.instagram.com/cup.phobun/",
           "source": "https://www.openstreetmap.org/node/6870973253",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "161 Bar Mleczny",
@@ -341,7 +340,7 @@
           "url": "https://www.instagram.com/161barmleczny/",
           "source": "https://www.openstreetmap.org/node/7044025053",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Otomea Nail & Beauty Salon",
@@ -350,7 +349,7 @@
           "url": "https://www.instagram.com/otomea.nails/",
           "source": "https://www.openstreetmap.org/node/7551857258",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Sin Nombre Studios",
@@ -359,7 +358,7 @@
           "url": "https://www.instagram.com/sin_nombre_studios/",
           "source": "https://www.openstreetmap.org/node/8039852985",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "The Wee Sister",
@@ -368,7 +367,7 @@
           "url": "https://www.instagram.com/weesisterchelsea/",
           "source": "https://www.openstreetmap.org/node/8202853199",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Fig House",
@@ -377,7 +376,7 @@
           "url": "https://www.instagram.com/thefighousecafe/",
           "source": "https://www.openstreetmap.org/node/8221896517",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "The Works Cafe",
@@ -386,7 +385,7 @@
           "url": "https://www.instagram.com/theworkscafeldn/",
           "source": "https://www.openstreetmap.org/node/8328784914",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Shankey's",
@@ -395,7 +394,7 @@
           "url": "https://www.instagram.com/shankeys.hackney/",
           "source": "https://www.openstreetmap.org/node/8345300717",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Bake Street",
@@ -404,7 +403,7 @@
           "url": "https://www.instagram.com/bakestreetldn/",
           "source": "https://www.openstreetmap.org/node/8377745547",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Wok n' Grill",
@@ -413,7 +412,7 @@
           "url": "https://www.instagram.com/wokandgrilluk/",
           "source": "https://www.openstreetmap.org/node/8462348036",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Brixton Street Gym",
@@ -422,7 +421,7 @@
           "url": "https://www.instagram.com/BrixtonStreetGym/",
           "source": "https://www.openstreetmap.org/node/8651374371",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "21 Sid Tarot & Coffee",
@@ -431,7 +430,7 @@
           "url": "https://www.instagram.com/21_tarot_and_coffee/",
           "source": "https://www.openstreetmap.org/node/8669391506",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Pockets",
@@ -440,7 +439,7 @@
           "url": "https://www.instagram.com/pockets_uk/",
           "source": "https://www.openstreetmap.org/node/8669391510",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Bunch Hackney",
@@ -449,7 +448,7 @@
           "url": "https://www.instagram.com/bunchhackney/",
           "source": "https://www.openstreetmap.org/node/8808764226",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Unity Cafe",
@@ -458,7 +457,7 @@
           "url": "https://www.instagram.com/unitycafeleytonstone/",
           "source": "https://www.openstreetmap.org/node/8895970264",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Forno Brixton",
@@ -467,7 +466,7 @@
           "url": "https://www.instagram.com/fornobrixton/",
           "source": "https://www.openstreetmap.org/node/9082973518",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Bandito Burger",
@@ -476,7 +475,7 @@
           "url": "https://www.instagram.com/banditoburger/",
           "source": "https://www.openstreetmap.org/node/9103441217",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Casa Jardim",
@@ -485,7 +484,7 @@
           "url": "https://www.instagram.com/casajardimlondon/",
           "source": "https://www.openstreetmap.org/node/9172365417",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Thingy Cafe",
@@ -494,7 +493,7 @@
           "url": "https://www.instagram.com/thingypeople/",
           "source": "https://www.openstreetmap.org/node/9460835476",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Joiners Arms",
@@ -503,7 +502,7 @@
           "url": "https://www.instagram.com/joinersarms.se13/",
           "source": "https://www.openstreetmap.org/node/9607793865",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Wenoc",
@@ -512,7 +511,7 @@
           "url": "https://www.instagram.com/wenoc_uk/",
           "source": "https://www.openstreetmap.org/node/9713799174",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Bakehouse by Signorelli",
@@ -521,7 +520,7 @@
           "url": "https://www.instagram.com/bakehouse_by_signorelli/",
           "source": "https://www.openstreetmap.org/node/9904646758",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Boys 'n' Berry",
@@ -530,7 +529,7 @@
           "url": "https://www.instagram.com/boysnberry_london/",
           "source": "https://www.openstreetmap.org/node/9907991264",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "The Lowback",
@@ -539,7 +538,7 @@
           "url": "https://www.instagram.com/thelowbackbar/",
           "source": "https://www.openstreetmap.org/node/10034149592",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Veli's Grooming",
@@ -548,7 +547,7 @@
           "url": "https://www.instagram.com/velisgrooming/",
           "source": "https://www.openstreetmap.org/node/10068538732",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "The Real Turkish",
@@ -557,7 +556,7 @@
           "url": "https://www.instagram.com/therealturkishcatford/",
           "source": "https://www.openstreetmap.org/node/10092095486",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Calm Indian Cow",
@@ -566,7 +565,7 @@
           "url": "https://www.instagram.com/calmindiancow/",
           "source": "https://www.openstreetmap.org/node/10094817176",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Mare Street Market Deli",
@@ -575,7 +574,7 @@
           "url": "https://www.instagram.com/msmdeli/",
           "source": "https://www.openstreetmap.org/node/10135746291",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Eighty’s Kitchen",
@@ -584,7 +583,7 @@
           "url": "https://www.instagram.com/eightyskitchen/",
           "source": "https://www.openstreetmap.org/node/10166842911",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Happy Nails",
@@ -593,7 +592,7 @@
           "url": "https://www.instagram.com/happynails123woolwichroad/",
           "source": "https://www.openstreetmap.org/node/10253245700",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Mara Coffee",
@@ -602,7 +601,7 @@
           "url": "https://www.instagram.com/mara.coffee/",
           "source": "https://www.openstreetmap.org/node/10253435803",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Blackheath Nails Spa",
@@ -611,7 +610,7 @@
           "url": "https://www.instagram.com/blackheathnailspa/",
           "source": "https://www.openstreetmap.org/node/10253435806",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Lady Deni Brunch",
@@ -620,7 +619,7 @@
           "url": "https://www.instagram.com/ladydenibrunch/",
           "source": "https://www.openstreetmap.org/node/10253439654",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Faith Kitchen",
@@ -629,7 +628,7 @@
           "url": "https://www.instagram.com/the.faith.kitchen/",
           "source": "https://www.openstreetmap.org/node/10253439675",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Greenwich Morning",
@@ -638,7 +637,7 @@
           "url": "https://www.instagram.com/greenwichmorning/",
           "source": "https://www.openstreetmap.org/node/10266440513",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Pop'n Pier",
@@ -647,7 +646,7 @@
           "url": "https://www.instagram.com/thepier.greenwich/",
           "source": "https://www.openstreetmap.org/node/10266440514",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         },
         {
           "title": "Gifts from the Himalaya",
@@ -656,22 +655,21 @@
           "url": "https://www.instagram.com/giftsfromthehimalaya/",
           "source": "https://www.openstreetmap.org/node/10266440605",
           "kind": "ig",
-          "date": 1798545365
+          "date": 1798740515
         }
-      ],
-      "failed": true
+      ]
     },
     "Чикаго": {
-      "at": 1798713529,
+      "at": 1798740515,
       "items": [
         {
-          "title": "Mother Day Cleaning Llc",
-          "tag": "Почистване",
+          "title": "Haley'S African Hair Braiding Llc",
+          "tag": "Салон за красота",
           "city": "Чикаго, САЩ",
           "kind": "permit",
           "date": 1798502400,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119090",
-          "url": "https://www.google.com/maps/search/?api=1&query=MOTHER%20DAY%20CLEANING%20LLC%20Chicago%2060641"
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119079",
+          "url": "https://www.google.com/maps/search/?api=1&query=HALEY%27S%20AFRICAN%20HAIR%20BRAIDING%20LLC%20Chicago%2060649"
         },
         {
           "title": "Parker Nail Salon",
@@ -683,22 +681,13 @@
           "url": "https://www.google.com/maps/search/?api=1&query=PARKER%20NAIL%20SALON%20Chicago%2060617"
         },
         {
-          "title": "Haley'S African Hair Braiding Llc",
-          "tag": "Салон за красота",
+          "title": "Mother Day Cleaning Llc",
+          "tag": "Почистване",
           "city": "Чикаго, САЩ",
           "kind": "permit",
           "date": 1798502400,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119079",
-          "url": "https://www.google.com/maps/search/?api=1&query=HALEY%27S%20AFRICAN%20HAIR%20BRAIDING%20LLC%20Chicago%2060649"
-        },
-        {
-          "title": "Julzfamousbling",
-          "tag": "Салон за красота",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1798416000,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118894",
-          "url": "https://www.google.com/maps/search/?api=1&query=Julzfamousbling%20Chicago%2060607"
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119090",
+          "url": "https://www.google.com/maps/search/?api=1&query=MOTHER%20DAY%20CLEANING%20LLC%20Chicago%2060641"
         },
         {
           "title": "Uptown Flow Hair Salon",
@@ -710,13 +699,13 @@
           "url": "https://www.google.com/maps/search/?api=1&query=UPTOWN%20FLOW%20HAIR%20SALON%20Chicago%2060640"
         },
         {
-          "title": "Smile And Be Happy",
-          "tag": "Заведение",
+          "title": "Julzfamousbling",
+          "tag": "Салон за красота",
           "city": "Чикаго, САЩ",
           "kind": "permit",
-          "date": 1798070400,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113453",
-          "url": "https://www.google.com/maps/search/?api=1&query=SMILE%20AND%20BE%20HAPPY%20Chicago%2060639"
+          "date": 1798416000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3118894",
+          "url": "https://www.google.com/maps/search/?api=1&query=Julzfamousbling%20Chicago%2060607"
         },
         {
           "title": "The Heritage Brand Llc",
@@ -726,6 +715,15 @@
           "date": 1798070400,
           "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3119023",
           "url": "https://www.google.com/maps/search/?api=1&query=The%20Heritage%20Brand%20LLC%20Chicago%2060607"
+        },
+        {
+          "title": "Smile And Be Happy",
+          "tag": "Заведение",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1798070400,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113453",
+          "url": "https://www.google.com/maps/search/?api=1&query=SMILE%20AND%20BE%20HAPPY%20Chicago%2060639"
         },
         {
           "title": "Insane Cutz & Styles",
@@ -1032,29 +1030,11 @@
           "date": 1796947200,
           "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3114021",
           "url": "https://www.google.com/maps/search/?api=1&query=ENVY%20ME%20SALON%20Chicago%2060624"
-        },
-        {
-          "title": "Kay Press",
-          "tag": "Почистване",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1796947200,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113157",
-          "url": "https://www.google.com/maps/search/?api=1&query=KAY%20PRESS%20Chicago%2060601"
-        },
-        {
-          "title": "Allure Beauty Spa",
-          "tag": "Салон за красота",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1796860800,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3113598",
-          "url": "https://www.google.com/maps/search/?api=1&query=ALLURE%20BEAUTY%20SPA%20Chicago%2060608"
         }
       ]
     },
     "WordPress Jobs": {
-      "at": 1798713529,
+      "at": 1798740515,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1074,10 +1054,28 @@
     }
   },
   "feeds": {
-    "Freelancer": 32,
+    "Freelancer": 35,
     "PeoplePerHour": 4
   },
   "items": [
+    {
+      "name": "Freelancer",
+      "title": "Modern Responsive React Business Website",
+      "date": 1798734282,
+      "url": "https://www.freelancer.com/projects/react-js/Modern-Responsive-React-Business-Website",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
+    {
+      "name": "Freelancer",
+      "title": "Recruiting and Staffing Website",
+      "date": 1798733573,
+      "url": "https://www.freelancer.com/projects/web-design/Recruiting-Staffing-Website",
+      "price": "600–1500 INR",
+      "tag": "Уебсайт",
+      "score": 100
+    },
     {
       "name": "Freelancer",
       "title": "Find a Buyer for My Website",
@@ -1116,21 +1114,48 @@
     },
     {
       "name": "Freelancer",
-      "title": "React Website Redesign for SEO",
-      "date": 1798650672,
-      "url": "https://www.freelancer.com/projects/ui-design/React-Website-Redesign-for-SEO",
-      "price": "1500–12500 INR",
-      "tag": "Редизайн",
-      "score": 100
+      "title": "Website or App Development",
+      "date": 1798738438,
+      "url": "https://www.freelancer.com/projects/android/Website-App-Development-40891532",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 90
     },
     {
       "name": "Freelancer",
-      "title": "Local Business Directory Website",
-      "date": 1798637253,
-      "url": "https://www.freelancer.com/projects/web-development/Local-Business-Directory-Website",
+      "title": "MediCare Diagnostic Centre Management Website",
+      "date": 1798734767,
+      "url": "https://www.freelancer.com/projects/mongodb/MediCare-Diagnostic-Centre-Management",
+      "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Update Website Design and SEO",
+      "date": 1798731127,
+      "url": "https://www.freelancer.com/projects/web-design/Update-Website-Design-SEO",
+      "price": "30–250 USD",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Creative Book Review Website Design",
+      "date": 1798730087,
+      "url": "https://www.freelancer.com/projects/web-design/Creative-Book-Review-Website-Design",
+      "price": "750–1500 USD",
+      "tag": "Уебсайт",
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Enhance Psychiatrist Website Functionality",
+      "date": 1798723969,
+      "url": "https://www.freelancer.com/projects/web-development/Enhance-Psychiatrist-Website",
       "price": "600–1500 INR",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1224,78 +1249,6 @@
     },
     {
       "name": "Freelancer",
-      "title": "Website Developer Needed for Website Development",
-      "date": 1798652040,
-      "url": "https://www.freelancer.com/projects/web-development/Website-Developer-Needed-for-Website",
-      "price": "12500–37500 INR",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Build High-Converting Agency Website",
-      "date": 1798649707,
-      "url": "https://www.freelancer.com/projects/web-design/Build-High-Converting-Agency-Website",
-      "price": "30–250 USD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Build Interactive Movie Discovery Website",
-      "date": 1798646426,
-      "url": "https://www.freelancer.com/projects/web-development/Build-Interactive-Movie-Discovery",
-      "price": "12500–37500 INR",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Devotional YouTube Video Website",
-      "date": 1798644971,
-      "url": "https://www.freelancer.com/projects/web-design/Devotional-YouTube-Video-Website",
-      "price": "1500–12500 INR",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Remove Mugshot From News Website",
-      "date": 1798644247,
-      "url": "https://www.freelancer.com/projects/data-analysis/Remove-Mugshot-From-News-Website",
-      "price": "250–750 USD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Build Physical Products Ecommerce Store",
-      "date": 1798640671,
-      "url": "https://www.freelancer.com/projects/web-development/Build-Physical-Products-Ecommerce-Store",
-      "price": "600–1500 INR",
-      "tag": "Онлайн магазин",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Redesign Robotics AI Website for Leads",
-      "date": 1798638939,
-      "url": "https://www.freelancer.com/projects/web-design/Redesign-Robotics-Website-for-Leads",
-      "price": "250–750 USD",
-      "tag": "Редизайн",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Blog or News Website Development",
-      "date": 1798630250,
-      "url": "https://www.freelancer.com/projects/web-development/Blog-News-Website-Development",
-      "price": "12500–37500 INR",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
       "title": "German Electronics Website Localization Consultant",
       "date": 1798697193,
       "url": "https://www.freelancer.com/projects/technical-translation/German-Electronics-Website-Localization",
@@ -1309,6 +1262,24 @@
       "date": 1798662126,
       "url": "https://www.freelancer.com/projects/web-design/Business-Website-for-Services-Showcase",
       "price": "12500–37500 INR",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "React Website Redesign for SEO",
+      "date": 1798650672,
+      "url": "https://www.freelancer.com/projects/ui-design/React-Website-Redesign-for-SEO",
+      "price": "1500–12500 INR",
+      "tag": "Редизайн",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Local Business Directory Website",
+      "date": 1798637253,
+      "url": "https://www.freelancer.com/projects/web-development/Local-Business-Directory-Website",
+      "price": "600–1500 INR",
       "tag": "Уебсайт",
       "score": 85
     },
@@ -1350,20 +1321,47 @@
     },
     {
       "name": "Freelancer",
-      "title": "Digital Product Website With Admin Panel",
-      "date": 1798646242,
-      "url": "https://www.freelancer.com/projects/css/Digital-Product-Website-With-Admin",
-      "price": "750–1250 INR/h",
+      "title": "Build High-Converting Agency Website",
+      "date": 1798649707,
+      "url": "https://www.freelancer.com/projects/web-design/Build-High-Converting-Agency-Website",
+      "price": "30–250 USD",
       "tag": "Уебсайт",
       "score": 75
     },
     {
       "name": "Freelancer",
-      "title": "Strategi Penghasilan dari Website",
-      "date": 1798633196,
-      "url": "https://www.freelancer.com/projects/business-consultant/Strategi-Penghasilan-dari-Website",
-      "price": "250–750 USD",
+      "title": "Build Interactive Movie Discovery Website",
+      "date": 1798646426,
+      "url": "https://www.freelancer.com/projects/web-development/Build-Interactive-Movie-Discovery",
+      "price": "12500–37500 INR",
       "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Devotional YouTube Video Website",
+      "date": 1798644971,
+      "url": "https://www.freelancer.com/projects/web-design/Devotional-YouTube-Video-Website",
+      "price": "1500–12500 INR",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Build Physical Products Ecommerce Store",
+      "date": 1798640671,
+      "url": "https://www.freelancer.com/projects/web-development/Build-Physical-Products-Ecommerce-Store",
+      "price": "600–1500 INR",
+      "tag": "Онлайн магазин",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Redesign Robotics AI Website for Leads",
+      "date": 1798638939,
+      "url": "https://www.freelancer.com/projects/web-design/Redesign-Robotics-Website-for-Leads",
+      "price": "250–750 USD",
+      "tag": "Редизайн",
       "score": 75
     },
     {
@@ -1383,6 +1381,15 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 65
+    },
+    {
+      "name": "Freelancer",
+      "title": "Digital Product Website With Admin Panel",
+      "date": 1798646242,
+      "url": "https://www.freelancer.com/projects/css/Digital-Product-Website-With-Admin",
+      "price": "750–1250 INR/h",
+      "tag": "Уебсайт",
+      "score": 60
     },
     {
       "name": "PeoplePerHour",
