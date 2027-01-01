@@ -1,5 +1,5 @@
 {
-  "time": 1798759729,
+  "time": 1798775977,
   "sources": {
     "Маями": {
       "at": 1798740515,
@@ -660,7 +660,7 @@
       ]
     },
     "Чикаго": {
-      "at": 1798740515,
+      "at": 1798775977,
       "items": [
         {
           "title": "Haley'S African Hair Braiding Llc",
@@ -1034,7 +1034,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798759729,
+      "at": 1798775977,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1054,16 +1054,16 @@
     }
   },
   "feeds": {
-    "Freelancer": 36,
+    "Freelancer": 37,
     "PeoplePerHour": 4
   },
   "items": [
     {
       "name": "Freelancer",
-      "title": "Website Launch Press Release Writing",
-      "date": 1798758289,
-      "url": "https://www.freelancer.com/projects/public-relations/Website-Launch-Press-Release-Writing",
-      "price": "30–250 USD",
+      "title": "Repair Service Website With Booking",
+      "date": 1798762800,
+      "url": "https://www.freelancer.com/projects/web-development/Repair-Service-Website-With-Booking",
+      "price": "15–25 USD/h",
       "tag": "Уебсайт",
       "score": 100
     },
@@ -1114,12 +1114,21 @@
     },
     {
       "name": "Freelancer",
-      "title": "Business Website With Contact Page",
-      "date": 1798674995,
-      "url": "https://www.freelancer.com/projects/web-design/Business-Website-With-Contact-Page",
-      "price": "250–750 USD",
+      "title": "Skill Learning App and Website",
+      "date": 1798769109,
+      "url": "https://www.freelancer.com/projects/app-development/Skill-Learning-App-Website",
+      "price": "12500–37500 INR",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
+    },
+    {
+      "name": "Freelancer",
+      "title": "Recreate Carrd One-Page Website Template",
+      "date": 1798762751,
+      "url": "https://www.freelancer.com/projects/web-design/Recreate-Carrd-One-Page-Website",
+      "price": "10–30 USD",
+      "tag": "Уебсайт",
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1231,27 +1240,18 @@
     },
     {
       "name": "Freelancer",
-      "title": "Design a Standout Travel eSIM Homepage",
-      "date": 1798687114,
-      "url": "https://www.freelancer.com/projects/user-experience-design/Design-Standout-Travel-eSIM-Homepage",
-      "price": "250–750 USD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
-      "title": "Website Color Scheme Integration",
-      "date": 1798673501,
-      "url": "https://www.freelancer.com/projects/web-design/Website-Color-Scheme-Integration",
-      "price": "750–1500 USD",
-      "tag": "Уебсайт",
-      "score": 90
-    },
-    {
-      "name": "Freelancer",
       "title": "German Electronics Website Localization Consultant",
       "date": 1798697193,
       "url": "https://www.freelancer.com/projects/technical-translation/German-Electronics-Website-Localization",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 85
+    },
+    {
+      "name": "Freelancer",
+      "title": "Business Website With Contact Page",
+      "date": 1798674995,
+      "url": "https://www.freelancer.com/projects/web-design/Business-Website-With-Contact-Page",
       "price": "250–750 USD",
       "tag": "Уебсайт",
       "score": 85
@@ -1312,10 +1312,19 @@
     },
     {
       "name": "Freelancer",
-      "title": "Website Penjualan Online",
-      "date": 1798681603,
-      "url": "https://www.freelancer.com/projects/web-development/Website-Penjualan-Online",
+      "title": "Design a Standout Travel eSIM Homepage",
+      "date": 1798687114,
+      "url": "https://www.freelancer.com/projects/user-experience-design/Design-Standout-Travel-eSIM-Homepage",
       "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Website Color Scheme Integration",
+      "date": 1798673501,
+      "url": "https://www.freelancer.com/projects/web-design/Website-Color-Scheme-Integration",
+      "price": "750–1500 USD",
       "tag": "Уебсайт",
       "score": 75
     },
@@ -1356,15 +1365,6 @@
       "score": 75
     },
     {
-      "name": "Freelancer",
-      "title": "Devotional YouTube Video Website",
-      "date": 1798644971,
-      "url": "https://www.freelancer.com/projects/web-design/Devotional-YouTube-Video-Website",
-      "price": "1500–12500 INR",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
       "name": "PeoplePerHour",
       "title": "Web design",
       "date": 1798520813,
@@ -1390,6 +1390,15 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 65
+    },
+    {
+      "name": "Freelancer",
+      "title": "Website Penjualan Online",
+      "date": 1798681603,
+      "url": "https://www.freelancer.com/projects/web-development/Website-Penjualan-Online",
+      "price": "250–750 USD",
+      "tag": "Уебсайт",
+      "score": 60
     },
     {
       "name": "Freelancer",
