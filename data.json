@@ -1,5 +1,5 @@
 {
-  "time": 1798835356,
+  "time": 1798853776,
   "sources": {
     "Маями": {
       "at": 1798740515,
@@ -1063,7 +1063,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798835356,
+      "at": 1798853776,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1083,10 +1083,19 @@
     }
   },
   "feeds": {
-    "Freelancer": 34,
+    "Freelancer": 32,
     "PeoplePerHour": 4
   },
   "items": [
+    {
+      "name": "Freelancer",
+      "title": "Build a Business Information Website",
+      "date": 1798850151,
+      "url": "https://www.freelancer.com/projects/graphic-design/Build-Business-Information-Website",
+      "price": "15–25 USD/h",
+      "tag": "Уебсайт",
+      "score": 100
+    },
     {
       "name": "Freelancer",
       "title": "Company Evaluation Website and Software",
@@ -1134,12 +1143,12 @@
     },
     {
       "name": "Freelancer",
-      "title": "Repair Service Website With Booking",
-      "date": 1798762800,
-      "url": "https://www.freelancer.com/projects/web-development/Repair-Service-Website-With-Booking",
-      "price": "15–25 USD/h",
-      "tag": "Уебсайт",
-      "score": 100
+      "title": "Modern Website Rebuild",
+      "date": 1798842323,
+      "url": "https://www.freelancer.com/projects/graphic-design/Modern-Website-Rebuild",
+      "price": "250–750 USD",
+      "tag": "Редизайн",
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1251,10 +1260,10 @@
     },
     {
       "name": "Freelancer",
-      "title": "Modern Responsive React Business Website",
-      "date": 1798734282,
-      "url": "https://www.freelancer.com/projects/react-js/Modern-Responsive-React-Business-Website",
-      "price": "12500–37500 INR",
+      "title": "Repair Service Website With Booking",
+      "date": 1798762800,
+      "url": "https://www.freelancer.com/projects/web-development/Repair-Service-Website-With-Booking",
+      "price": "15–25 USD/h",
       "tag": "Уебсайт",
       "score": 85
     },
@@ -1269,19 +1278,10 @@
     },
     {
       "name": "Freelancer",
-      "title": "Find a Buyer for My Website",
-      "date": 1798707881,
-      "url": "https://www.freelancer.com/projects/business-development/Find-Buyer-for-Website",
+      "title": "WordPress Fashion Magazine Website",
+      "date": 1798852179,
+      "url": "https://www.freelancer.com/projects/web-design/WordPress-Fashion-Magazine-Website",
       "price": "10–30 USD",
-      "tag": "Уебсайт",
-      "score": 85
-    },
-    {
-      "name": "Freelancer",
-      "title": "Custom Website Icons Design",
-      "date": 1798834590,
-      "url": "https://www.freelancer.com/projects/adobe-illustrator/Custom-Website-Icons-Design",
-      "price": "30–250 USD",
       "tag": "Уебсайт",
       "score": 75
     },
@@ -1358,15 +1358,6 @@
       "score": 75
     },
     {
-      "name": "Freelancer",
-      "title": "Pastel Printable Activities Ecommerce Site",
-      "date": 1798709301,
-      "url": "https://www.freelancer.com/projects/css/Pastel-Printable-Activities-Ecommerce",
-      "price": "150000–250000 INR",
-      "tag": "Онлайн магазин",
-      "score": 75
-    },
-    {
       "name": "PeoplePerHour",
       "title": "Web design",
       "date": 1798520813,
@@ -1409,15 +1400,6 @@
       "url": "https://www.freelancer.com/projects/adobe-illustrator/Refresh-Website-Branding-Graphics",
       "price": "15–25 USD/h",
       "tag": "Редизайн",
-      "score": 60
-    },
-    {
-      "name": "Freelancer",
-      "title": "Weekly Custom Website Updates",
-      "date": 1798708508,
-      "url": "https://www.freelancer.com/projects/web-development/Weekly-Custom-Website-Updates",
-      "price": "600–1500 INR",
-      "tag": "Уебсайт",
       "score": 60
     },
     {
