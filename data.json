@@ -1,5 +1,5 @@
 {
-  "time": 1798853776,
+  "time": 1798878454,
   "sources": {
     "Маями": {
       "at": 1798740515,
@@ -662,7 +662,7 @@
       "failed": true
     },
     "Чикаго": {
-      "at": 1798835356,
+      "at": 1798878454,
       "items": [
         {
           "title": "Platinum Fades Wickerpark",
@@ -854,6 +854,15 @@
           "url": "https://www.google.com/maps/search/?api=1&query=moon%20bowls%20Chicago%2060612"
         },
         {
+          "title": "Todays Look",
+          "tag": "Салон за красота",
+          "city": "Чикаго, САЩ",
+          "kind": "permit",
+          "date": 1797552000,
+          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3103885",
+          "url": "https://www.google.com/maps/search/?api=1&query=TODAYS%20LOOK%20Chicago%2060641"
+        },
+        {
           "title": "Mr. Appliance Of West Loop",
           "tag": "Ремонт на уреди",
           "city": "Чикаго, САЩ",
@@ -870,15 +879,6 @@
           "date": 1797552000,
           "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3095766",
           "url": "https://www.google.com/maps/search/?api=1&query=MOLLY%27S%20CUPCAKES%20Chicago%2060601"
-        },
-        {
-          "title": "Todays Look",
-          "tag": "Салон за красота",
-          "city": "Чикаго, САЩ",
-          "kind": "permit",
-          "date": 1797552000,
-          "source": "https://data.cityofchicago.org/resource/r5kz-chrr.json?license_id=3103885",
-          "url": "https://www.google.com/maps/search/?api=1&query=TODAYS%20LOOK%20Chicago%2060641"
         },
         {
           "title": "Gentlemen Jack Salon For Men",
@@ -1063,7 +1063,7 @@
       ]
     },
     "WordPress Jobs": {
-      "at": 1798853776,
+      "at": 1798878454,
       "items": [
         {
           "title": "Website developer freelancer",
@@ -1083,16 +1083,16 @@
     }
   },
   "feeds": {
-    "Freelancer": 32,
+    "Freelancer": 26,
     "PeoplePerHour": 4
   },
   "items": [
     {
       "name": "Freelancer",
-      "title": "Build a Business Information Website",
-      "date": 1798850151,
-      "url": "https://www.freelancer.com/projects/graphic-design/Build-Business-Information-Website",
-      "price": "15–25 USD/h",
+      "title": "Build Complete Business Website",
+      "date": 1798869006,
+      "url": "https://www.freelancer.com/projects/web-design/Build-Complete-Business-Website-40893046",
+      "price": "1500–12500 INR",
       "tag": "Уебсайт",
       "score": 100
     },
@@ -1134,12 +1134,12 @@
     },
     {
       "name": "Freelancer",
-      "title": "Responsive Brand Website Development",
-      "date": 1798783562,
-      "url": "https://www.freelancer.com/projects/web-design/Responsive-Brand-Website-Development",
+      "title": "Industrial Products Website Design",
+      "date": 1798862698,
+      "url": "https://www.freelancer.com/projects/web-design/Industrial-Products-Website-Design",
       "price": "1500–12500 INR",
       "tag": "Уебсайт",
-      "score": 100
+      "score": 90
     },
     {
       "name": "Freelancer",
@@ -1242,21 +1242,21 @@
     },
     {
       "name": "Freelancer",
-      "title": "NGO Website for Punarvaibhavam Foundation",
-      "date": 1798787463,
-      "url": "https://www.freelancer.com/projects/web-design/NGO-Website-for-Punarvaibhavam",
-      "price": "600–1500 INR",
+      "title": "Build a High-Impact Wix Website",
+      "date": 1798874023,
+      "url": "https://www.freelancer.com/projects/wix/Build-High-Impact-Wix-Website",
+      "price": "12500–37500 INR",
       "tag": "Уебсайт",
-      "score": 90
+      "score": 85
     },
     {
       "name": "Freelancer",
-      "title": "Skill Learning App and Website",
-      "date": 1798769109,
-      "url": "https://www.freelancer.com/projects/app-development/Skill-Learning-App-Website",
-      "price": "12500–37500 INR",
+      "title": "Responsive Brand Website Development",
+      "date": 1798783562,
+      "url": "https://www.freelancer.com/projects/web-design/Responsive-Brand-Website-Development",
+      "price": "1500–12500 INR",
       "tag": "Уебсайт",
-      "score": 90
+      "score": 85
     },
     {
       "name": "Freelancer",
@@ -1269,12 +1269,30 @@
     },
     {
       "name": "Freelancer",
-      "title": "Recruiting and Staffing Website",
-      "date": 1798733573,
-      "url": "https://www.freelancer.com/projects/web-design/Recruiting-Staffing-Website",
-      "price": "600–1500 INR",
+      "title": "WordPress Appointment Booking Website",
+      "date": 1798876031,
+      "url": "https://www.freelancer.com/projects/wordpress/WordPress-Appointment-Booking-Website",
+      "price": "2–8 USD/h",
       "tag": "Уебсайт",
-      "score": 85
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Input Data Kontak dari Website",
+      "date": 1798868300,
+      "url": "https://www.freelancer.com/projects/data-management/Input-Data-Kontak-dari-Website",
+      "price": "15–25 USD/h",
+      "tag": "Уебсайт",
+      "score": 75
+    },
+    {
+      "name": "Freelancer",
+      "title": "Website Toko Online Produk Fisik",
+      "date": 1798865529,
+      "url": "https://www.freelancer.com/projects/web-development/Website-Toko-Online-Produk-Fisik",
+      "price": "15–25 USD/h",
+      "tag": "Уебсайт",
+      "score": 75
     },
     {
       "name": "Freelancer",
@@ -1287,73 +1305,19 @@
     },
     {
       "name": "Freelancer",
-      "title": "Lighting E-Commerce Website Development",
-      "date": 1798747843,
-      "url": "https://www.freelancer.com/projects/web-development/Lighting-Commerce-Website-Development",
-      "price": "10000–20000 USD",
-      "tag": "Онлайн магазин",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Build Lighting Supplies Ecommerce Store",
-      "date": 1798741984,
-      "url": "https://www.freelancer.com/projects/web-development/Build-Lighting-Supplies-Ecommerce-Store",
-      "price": "5000–10000 USD",
-      "tag": "Онлайн магазин",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Website or App Development",
-      "date": 1798738438,
-      "url": "https://www.freelancer.com/projects/android/Website-App-Development-40891532",
-      "price": "250–750 USD",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "MediCare Diagnostic Centre Management Website",
-      "date": 1798734767,
-      "url": "https://www.freelancer.com/projects/mongodb/MediCare-Diagnostic-Centre-Management",
-      "price": "12500–37500 INR",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Update Website Design and SEO",
-      "date": 1798731127,
-      "url": "https://www.freelancer.com/projects/web-design/Update-Website-Design-SEO",
-      "price": "30–250 USD",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Creative Book Review Website Design",
-      "date": 1798730087,
-      "url": "https://www.freelancer.com/projects/web-design/Creative-Book-Review-Website-Design",
-      "price": "750–1500 USD",
-      "tag": "Уебсайт",
-      "score": 75
-    },
-    {
-      "name": "Freelancer",
-      "title": "Enhance Psychiatrist Website Functionality",
-      "date": 1798723969,
-      "url": "https://www.freelancer.com/projects/web-development/Enhance-Psychiatrist-Website",
+      "title": "NGO Website for Punarvaibhavam Foundation",
+      "date": 1798787463,
+      "url": "https://www.freelancer.com/projects/web-design/NGO-Website-for-Punarvaibhavam",
       "price": "600–1500 INR",
       "tag": "Уебсайт",
       "score": 75
     },
     {
       "name": "Freelancer",
-      "title": "Learner Homework and Website Builder App",
-      "date": 1798710039,
-      "url": "https://www.freelancer.com/projects/app-development/Learner-Homework-Website-Builder-App",
-      "price": "5–20 USD/h",
+      "title": "Skill Learning App and Website",
+      "date": 1798769109,
+      "url": "https://www.freelancer.com/projects/app-development/Skill-Learning-App-Website",
+      "price": "12500–37500 INR",
       "tag": "Уебсайт",
       "score": 75
     },
@@ -1383,24 +1347,6 @@
       "price": "",
       "tag": "Уебсайт",
       "score": 65
-    },
-    {
-      "name": "Freelancer",
-      "title": "Website Profil Bisnis Profesional",
-      "date": 1798745974,
-      "url": "https://www.freelancer.com/projects/web-design/Website-Profil-Bisnis-Profesional",
-      "price": "15–25 USD/h",
-      "tag": "Уебсайт",
-      "score": 60
-    },
-    {
-      "name": "Freelancer",
-      "title": "Refresh Website Branding and Graphics",
-      "date": 1798743393,
-      "url": "https://www.freelancer.com/projects/adobe-illustrator/Refresh-Website-Branding-Graphics",
-      "price": "15–25 USD/h",
-      "tag": "Редизайн",
-      "score": 60
     },
     {
       "name": "PeoplePerHour",
